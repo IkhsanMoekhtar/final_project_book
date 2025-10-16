@@ -1,0 +1,22 @@
+{
+    "sourceFile": "KataPengantar/kata-pengantar.tex",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1748071474190,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1748071524409,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n Penelitian ini disusun dalam rangka pemenuhan Tugas Akhir sebagai syarat kelulusan Mahasiswa ITS. Oleh karena itu, penulis mengucapkan banyak terima kasih kepada Oleh karena itu, penulis mengucapkan terima kasih kepada:\n \n \\begin{enumerate}[nolistsep]\n   \\item Bapak Dr. Arief Kurniawan, S.T., M.T., selaku Kepala Departemen Teknik Komputer, Fakultas Teknologi Elektro dan Informatika Cerdas, Institut Teknologi Sepuluh Nopember.\n-  \\item Bapak \\advisor selaku Dosen Pembimbing I dan Ibu \\coadvisor selaku Dosen Pembimbing II yang telah memberikan arahan dan membantu penulis selama pengerjaan tugas akhir ini.\n+  \\item Ibu \\advisor selaku Dosen Pembimbing I dan Bapak \\coadvisor selaku Dosen Pembimbing II yang telah memberikan arahan dan membantu penulis selama pengerjaan tugas akhir ini.\n   \\item Bapak-Ibu dosen pengajar Departemen Teknik Komputer, atas ilmu yang telah diberikan kepada penulis selama menjalani masa perkuliahan.\n   \\item Kedua Orangtua, Adik, Kakek, Nenek, dan keluarga yang telah memberikan doa serta dukungan selama penulis mengenyam pendidikan.\n \n   \\item Teman - teman laboratorium Multimedia dan Internet Of Things (MIOT) yang membantu penulist dalam pengerjaan tugas akhir ini\n"
+                }
+            ],
+            "date": 1748071474190,
+            "name": "Commit-0",
+            "content": "\\begin{center}\n  \\Large\n  \\textbf{KATA PENGANTAR}\n\\end{center}\n\n\\addcontentsline{toc}{chapter}{KATA PENGANTAR}\n\n\\vspace{2ex}\n\n% Ubah paragraf-paragraf berikut dengan isi dari kata pengantar\n\nPuji dan syukur kehadirat Tuhan Yang Maha Esa, atas segala rahmat dan karunia-Nya, sehingga penulis dapat menyelesaikan penelitian ini yang berjudul \\tatitle\n\nPenelitian ini disusun dalam rangka pemenuhan Tugas Akhir sebagai syarat kelulusan Mahasiswa ITS. Oleh karena itu, penulis mengucapkan banyak terima kasih kepada Oleh karena itu, penulis mengucapkan terima kasih kepada:\n\n\\begin{enumerate}[nolistsep]\n  \\item Bapak Dr. Arief Kurniawan, S.T., M.T., selaku Kepala Departemen Teknik Komputer, Fakultas Teknologi Elektro dan Informatika Cerdas, Institut Teknologi Sepuluh Nopember.\n  \\item Bapak \\advisor selaku Dosen Pembimbing I dan Ibu \\coadvisor selaku Dosen Pembimbing II yang telah memberikan arahan dan membantu penulis selama pengerjaan tugas akhir ini.\n  \\item Bapak-Ibu dosen pengajar Departemen Teknik Komputer, atas ilmu yang telah diberikan kepada penulis selama menjalani masa perkuliahan.\n  \\item Kedua Orangtua, Adik, Kakek, Nenek, dan keluarga yang telah memberikan doa serta dukungan selama penulis mengenyam pendidikan.\n\n  \\item Teman - teman laboratorium Multimedia dan Internet Of Things (MIOT) yang membantu penulist dalam pengerjaan tugas akhir ini\n  \\item Tidak lupa kepada teman - teman Teknik Komputer yang memberikan motivasi dan semangat selama masa perkuliahan.\n\n\n\\end{enumerate}\n\nAkhir kata, semoga penelitian ini dapat memberikan manfaat kepada banyak pihak. Penulis menyadari jika tugas akhir ini masih jauh dari kata sempurna. Untuk itu penulis mengharapkan saran dan kritik yang bersifat membangun untuk dapat menuai hasi yang lebih baik lagi.\n\n\\begin{flushright}\n  \\begin{tabular}[b]{c}\n    \\place{}, \\MONTH{} \\the\\year{} \\\\\n    \\\\\n    \\\\\n    \\\\\n    \\\\\n    \\name{}\n  \\end{tabular}\n\\end{flushright}\n"
+        }
+    ]
+}

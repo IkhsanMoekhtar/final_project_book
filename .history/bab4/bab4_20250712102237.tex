@@ -1,0 +1,454 @@
+\chapter{PENGUJIAN}
+\label{sec:chap4_pengujian}
+\vspace{1ex}
+Pada bab ini, akan dijelaskan mengenai pengujian yang dilakukan terhadap data dan aplikasi mobile yang telah dikembangkan, pengujian ini bertujuan untuk membantu paramedis dalam menganalisis data rekam medis ECG pasien. tahap ini juga bertujuan untuk memastikan aplikasi berfungsi dengan baik, aman, dan mudah digunakan. Berbagai aspek, seperti fungsionalitas, kinerja, dan keamanan aplikasi, akan diuji untuk memastikan aplikasi siap digunakan dalam lingkungan medis.
+
+\section{Pengujian Fungsionalitas}
+
+\subsection{Pengujian Fitur Visualisasi Data}
+Pengujian ini dilakukan dengan melakukan pemrosesan data menggunakan program yang sudah dibuat, lalu membandingkan hasil pemrosesan dengan data yang sudah di proses oleh aplikasi pembaca ECG yang sudah di sediakan oleh perangkat medis Healforce. Berikut adalah perbandingan data yang sudah dilakukan.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.47]{gambar/data_ecg.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Data ECG Pada Aplikasi Healforce}
+	% Label referensi dari gambar yang diinputkan
+	
+\end{figure}
+
+Gambar diatas merupakan hasil data ECG yang di proses oleh aplikasi yang disediakan oleh perangkat medis Healforce. Berikut adalah tampilan data yang sudah diproses pada program python.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.47]{gambar/data_ecg_python.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Data ECG Pada Program Python}
+	% Label referensi dari gambar yang diinputkan
+	
+\end{figure}
+
+Dapat dilihat kalau data pada program python sudah sama dengan yang ada pada aplikasi healforce menandakan pembacaan data sudah berhasil dengan baik.\\
+Kemudian akan dilakukan pengujian mengenai konversi data ke .csv agar dapat dibaca pada aplikasi mobile. Berikut adalah tampilan data yang sudah dikonversi menjadi tipe data .csv. 
+
+\begin{table}[H]
+	\centering
+	\caption{Tabel Data ECG}
+	\begin{tabular}{|l|l|}
+		\hline
+		Elapsed Time & ECG I (mV) \\ \hline
+		0:00.040 & 0.020 \\ \hline
+		0:00.046 & 0.040 \\ \hline
+		0:00.080 & 0.100 \\ \hline
+		0:00.086 & 0.120\\ \hline
+		0:00.093 & 0.140\\ \hline
+		0:00.100 & 0.150\\ \hline
+		0:00.106 & 0.160\\ \hline
+		0:00.113 & 0.160\\ \hline
+		0:00.120 & 0.150\\ \hline
+		0:00.126 & 0.140\\ \hline
+		0:00.133 & 0.120\\ \hline
+		0:00.140 & 0.110\\ \hline
+		0:00.146 & 0.100\\ \hline
+		0:00.153 & 0.080\\ \hline
+		0:00.160 & 0.060\\ \hline
+	\end{tabular}
+\end{table}
+
+Data berikut akan disalurkan melalui websocket menuju aplikasi mobile. Berikut adalah tampilan data ECG yang sudah divisualisasikan pada aplikasi mobile.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.7]{gambar/UI_aplikasi.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Data Pada Aplikasi Mobile}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+pada tampilan aplikasi mobile, terlihat data yang sudah di konversi menjadi .csv memiliki hasil yang sama seperti yang ada pada program python menandakan aplikasi mobile dapat membaca file .SCP melalui aplikasi mobile.
+
+\subsection{Pengujian Perbandingan Data Asli Dengan Aplikasi Mobile}
+
+Untuk mendapatkan hasil yang lebih presisi dan detail, penulis sudah mengambil beberapa data ECG dari 10(sepuluh) individu dengan variasi data-data yang berbeda berikut adalah tabel perbandingan BPM(beat per-minute) antara data sebenarnya dengan data pada aplikasi mobile.\\
+Data diambil pada kondisi yang beragam. diantaranya ada data individu setelah tidur, data pada siang hari, data pada sore hari, data pada malam hari, serta data setelah melakukan aktivitas olahraga. Hal tersebut dilakukan demi mendapat variasi data yang beragam sehingga dapat membantu aplikasi dalam mencari keakuratan data antara data sebenarnya dengan data pada aplikasi mobile.
+
+\begin{table}[H]
+	\centering
+	\caption{Tabel Perbandingan Data ECG}
+	\label{tabel-data-perbandingan}
+	\begin{tabular}{|l|l|l|}
+		\hline
+		No & Data Asli & Data Aplikasi \\ \hline
+		1 & 75 BPM & 75.8 BPM \\ \hline
+		2 & 86 BPM & 84 BPM \\ \hline
+		3 & 71 BPM & 71.1 BPM \\ \hline
+		4 & 158 BPM & 162 BPM \\ \hline
+		5 & 96 BPM & 96.6 BPM \\ \hline
+		6 & 87 BPM & 87.7 BPM \\ \hline
+		7 & 103 BPM & 103 BPM \\ \hline
+		8 & 74 BPM & 72.4 BPM \\ \hline
+		9 & 69 BPM & 69.9 BPM \\ \hline
+		10 & 78 BPM & 78.2 BPM \\ \hline
+	\end{tabular}
+\end{table}
+
+Berdasarkan tabel \ref{tabel-data-perbandingan} perbedaan nilai ECG antara yang sebenarnya dengan aplikasi mobile masih bisa dikatakan masuk kedalam batas toleransi dimana batasan toleransi yang diberikan maksimal 2 sampai 3 perbedaan BPM. pada pasien nomor 4 terdapat perbedaan yang sangat jauh hingga melewati batas toleransi. perbedaan ini terjadi dikarenakan data yang diambil memiliki noise yang sangat tinggi sehingga memunculkan beberapa perbedaan yang cukup jauh.
+
+Data pada \ref{tabel-data-perbandingan} mencakup sepuluh orang yang berbeda dengan kondisi yang berbeda-beda juga. Diantaranya sinyal jantung saat pagi, siang, malam, sebelum tidur, bahkan setelah olahraga. hasil pada tabel membuktikan bahwa untuk kondisi pagi, siang, dan malam bahkan sebelum tidur untuk jantung orang normal berkisar diatas 70 BPM. dan untuk detak jantung orang dengan kondisi setelah olahraga akan memiliki nilai BPM diatas 100-140 BPM yang menandakan jantung bekerja dengan cepat untuk membawa darah dengan penuh oksigen keseluruh tubuh.
+
+Algoritma yang digunakan aplikasi mobile dalam menentukan nilai BPM melalui beberapa tahap. Dengan menjadikan puncak-R sebagai fondasi penentuan nilai BPM. Dimulai dari penerapan \emph{padding} sebagai pencegahan distorsi pada saat pemrosesan filter. Selanjutnya akan diterapkan beberapa \emph{filtering} seperti filter \emph{bandpass} yang digunakan sebagai isolasi rentang frekuensi yang khusus dari kompleks PQRS (sekitar 5-25 Hz), secara efektif menghilangkan \emph{noise} pada frekuensi rendah seperti \emph{baseline, wander} dan \emph{noise} frekuensi tinggi dari aktivitas otot. Setelah puncak-R terdeteksi maka akan melakukan penonjolan pada puncak-R membuat bentuk sinyal lebih tajam sehingga mudah dalam melakukan deteksi sinyal-sinyal jantung. Setelah sinyal ditajamkan selanjutnya dilakukan penghalusan dengan tujuan menyingkirkan puncak-puncak kecil yang tidak relevan sebelum deteksi utama dilakukan.
+
+
+
+Proses deteksi puncak-R dilakukan secara adaptif, dimana batas ambang tidak statis, malainkan dihitung secara dinamis berdasarkan statistik sinyal seperti rata-rata, standar deviasi, dan amplitudo puncak awal sehingga dapat bekerja dengan baik untuk berbagai macam kualitas sinyal. Setelah kandidat puncak terdeteksi, program tidak langsung menerima titik-titik tersebut, melainkan program melakukan validasi secara berlapis, termasuk menyempurnakan lokasi setial puncak dengan mencarinya kembali pada sinyal asli yang lebih bersih. Menerapkan batas fisiologis demi menghapus puncak yang terdeteksi terlalu berdekatan, bahkan secara proaktif mencari kembali denyut yang mungkin terlewat diantara interval-interval yang ada.
+
+Terakhir, daftar puncak-R yang sudah bersih dan tervalidasi dengan baik, interval waktu (intervel R-R) dihitung dengan presisi. Nilai BPM akan dihitung menggunakan metode yang stabil dengan membagi jumlah total interval R-R yang terdeteksi dengan total durasi waktu dari puncak-R pertama hingga terakhir, kemudian mengkonversinya menjadi dalam satuan menit.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.4]{gambar/proses_BPM_2.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Proses Kalkulasi BPM}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Selain itu juga dilakukan pengujian perbandingan visual data keseluruhan antara visual data asli dan visual data pada aplikasi mobile. Dengan menambahkan fitur download sinyal ECG maka dapat dilakukan perbandingan keseluruhan antara aplikasi mobile dengan visual data aslinya.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.32]{gambar/perbandingan_visual.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Perbandingan Visual Data Aplikasi Mobile dan Asli}
+	% Label referensi dari gambar yang diinputkan
+	\label{perbandingan-visual}
+\end{figure}
+
+Gambar \ref{perbandingan-visual} sudah cukup membuktikan keakuratan data visual yang sudah dikonversi agar terbaca pada aplikasi mobile dengan tepat. keakuratan data tersebut membuktikan bahwa backend mampu mengkonversi data yang berasal dari alat ECG Monitor tanpa kehilangan data asli sedikitpun.
+
+\section{Pengujian Algoritma Kalkulasi Data ECG}
+Pengujian ini dilakukan untuk memastikan dan memilih algoritma apa yang paling sesuai dan paling akurat untuk diaplikasikan pada aplikasi mobile. Selain itu pengujian ini juga bertujuan untuk menentukan akurasi dan kecepatan prosees dari setiap algoritma agar aplikasi mobile dapat berjalan dengan optimal.
+
+\subsection{Pengujian Akurasi Terhadap Algoritma Pan Tompkins}
+
+\begin{table}[H]
+	\centering
+	\caption{Tabel Perbandingan Data ECG Menggunakan Algoritma Pan Tompkins}
+	\label{tabel-data-perbandingan-pan-tompkins}
+	\begin{tabular}{|l|l|l|}
+		\hline
+		No & Data Asli & Data Aplikasi \\ \hline
+		1 & 75 BPM & 76.1 BPM \\ \hline
+		2 & 86 BPM & 159.8 BPM \\ \hline
+		3 & 71 BPM & 91.4 BPM \\ \hline
+		4 & 158 BPM & 119.2 BPM \\ \hline
+		5 & 96 BPM & 97 BPM \\ \hline
+		6 & 87 BPM & 87.6 BPM \\ \hline
+		7 & 103 BPM & 113.3 BPM \\ \hline
+		8 & 74 BPM & 131.3 BPM \\ \hline
+		9 & 69 BPM & 69.8 BPM \\ \hline
+		10 & 78 BPM & 155.9 BPM \\ \hline
+	\end{tabular}
+\end{table}
+
+Berdasarkan tabel \ref{tabel-data-perbandingan-pan-tompkins} dapat dilihat bahwa algoritma Pan Tompkins memiliki akurasi yang cukup baik, namun ada beberapa data yang memiliki perbedaan yang cukup jauh. Hal tersebut terjadi karena algoritma Pan Tompkins tidak dapat menangani sinyal ECG yang memiliki noise yang tinggi. Selain itu algoritma ini juga membutuhkan waktu yang cukup lama dalam melakukan proses kalkulasi data ECG. Selain itu pananda R-peak yang dihasilkan juga masih tidak tepat terbukti pada gambar berikut.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.8]{gambar/sinyal_pantompkin.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Visualisasi Data ECG Menggunakan Algoritma Pan Tompkins}
+	% Label referensi dari gambar yang diinputkan
+	\label{sinyal-pantompkin}
+\end{figure}
+
+Gambar \ref{sinyal-pantompkin} menunjukkan visualisasi data ECG yang sudah diolah menggunakan algoritma Pan Tompkins. Terlihat pada gambar tersebut bahwa algoritma ini masih belum dapat mendeteksi r-peak dengan tepat, terlihat pada gambar tersebut ada beberapa r-peak yang tidak terdeteksi dan ada juga beberapa r-peak yang terdeteksi namun tidak sesuai dengan data aslinya. Hal ini disebabkan oleh algoritma Pan Tompkins yang tidak dapat menangani sinyal ECG yang memiliki noise yang tinggi. Namun algoritma ini masih mampu untuk mendeteksi letak lokasi R-peak dengan cukup baik meskipun masih belum tepat.
+
+\subsection{Pengujian Akurasi Terhadap Algoritma Envelope-Based Adaptive Peak Detection}
+Pengujian ini dilakukan dengan menggunakan algoritma Envelope-Based Adaptive Peak Detection. Algoritma ini merupakan algoritma yang cukup baru dan masih jarang digunakan dalam pengolahan sinyal ECG. Berikut adalah tabel perbandingan data ECG menggunakan algoritma ini.
+
+\begin{table}[H]
+	\centering
+	\captionsetup{justification=centering}
+	\caption{Tabel Perbandingan Data ECG Menggunakan Algoritma Envelope-Based Adaptive Peak Detection}
+	\label{tabel-data-perbandingan-envelope}
+	\begin{tabular}{|l|l|l|}
+		\hline
+		No & Data Asli & Data Aplikasi \\ \hline
+		1 & 75 BPM & 73.9 BPM \\ \hline
+		2 & 86 BPM & 86.1 BPM \\ \hline
+		3 & 71 BPM & 71.1 BPM \\ \hline
+		4 & 158 BPM & 109.6 BPM \\ \hline
+		5 & 96 BPM & 97 BPM \\ \hline
+		6 & 87 BPM & 88.2 BPM \\ \hline
+		7 & 103 BPM & 105 BPM \\ \hline
+		8 & 74 BPM & 72.4 BPM \\ \hline
+		9 & 69 BPM & 69.9 BPM \\ \hline
+		10 & 78 BPM & 79 BPM \\ \hline
+	\end{tabular}
+\end{table}
+
+Berdasarkan tabel \ref{tabel-data-perbandingan-envelope} dapat dilihat bahwa algoritma Envelope-Based Adaptive Peak Detection memiliki akurasi yang cukup baik, namun ada beberapa data yang memiliki perbedaan yang cukup jauh. Hal tersebut terjadi karena algoritma ini masih belum dapat menangani sinyal ECG yang memiliki noise yang tinggi. Namun algoritma ini memiliki keunggulan dalam hal kecepatan proses kalkulasi data ECG. Algoritma ini mampu melakukan proses kalkulasi data ECG dengan cepat dan efisien. Algoritma ini memang memiliki nilai BPM yang dapat dikatakan baik namun pada hal deteksi r-peak, algoritma ini masih sedikit mengalami kesalahan dalam deteksi.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.8]{gambar/sinyal_envelope.png}
+	% Keterangan gambar yang diinputkan
+	\captionsetup{justification=centering}
+	\caption{Visualisasi Data ECG Menggunakan Algoritma Envelope-Based Adaptive Peak Detection}
+	% Label referensi dari gambar yang diinputkan
+	\label{sinyal-envelope}
+\end{figure}
+
+Gambar \ref{sinyal-envelope} menunjukkan visualisasi data ECG yang sudah diolah menggunakan algoritma Envelope-Based Adaptive Peak Detection. Terlihat pada gambar tersebut bahwa algoritma ini masih belum dapat mendeteksi r-peak dengan tepat. Ada beberapa r-peak yang tidak terdeteksi dan ada juga beberapa r-peak yang terdeteksi namun tidak sesuai dengan data aslinya. Hal ini disebabkan oleh algoritma ini yang masih belum dapat menangani sinyal ECG yang memiliki noise yang tinggi. Algoritma ini masih mampu untuk mendeteksi letak lokasi r-peak dengan cukup baik meskipun masih belum tepat.
+
+\subsection{Pengujian Akurasi Terhadap Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform}
+
+Pengujian Data ECG dilakukan dengan menggunakan algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform. Algoritma ini secara sistematis mengidentifikasi R-peak melalui beberapa tahapan pemrosesan. Awalnya, metode Empirical Mode Decomposition (EMD) diterapkan untuk menguraikan sinyal EKG menjadi beberapa komponen frekuensi yang disebut Intrinsic Mode Functions (IMFs). Beberapa IMF pertama, yang mengandung komponen frekuensi tinggi dari kompleks QRS, kemudian dijumlahkan untuk merekonstruksi sinyal QRS yang lebih bersih dan terisolasi dari noise frekuensi rendah. Secara paralel, Hilbert Transform digunakan pada IMF yang sama untuk menghitung amplitudo instan, yaitu sebuah ukuran energi sinyal pada setiap titik waktu. Langkah inti dari metode ini adalah menciptakan sinyal deteksi baru dengan mengalikan sinyal QRS yang telah direkonstruksi dengan nilai amplitudo instannya. Proses ini secara signifikan memperkuat amplitudo R-peak dibandingkan gelombang lainnya. Akhirnya, puncak-puncak diidentifikasi dari sinyal deteksi ini menggunakan ambang batas adaptif yang nilainya ditentukan oleh statistik (rata-rata dan standar deviasi) dari sinyal itu sendiri, sehingga memastikan deteksi yang akurat dan andal.
+
+\begin{table}[H]
+	\centering
+	\captionsetup{justification=centering}
+	\caption{Tabel Perbandingan Data ECG Menggunakan Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform}
+	\label{tabel-data-perbandingan-emd-hilbert}
+	\begin{tabular}{|l|l|l|}
+		\hline
+		No & Data Asli & Data Aplikasi \\ \hline
+		1 & 75 BPM & 76.1 BPM \\ \hline
+		2 & 86 BPM & 84 BPM \\ \hline
+		3 & 71 BPM & 71.1 BPM \\ \hline
+		4 & 158 BPM & 102.4 BPM \\ \hline
+		5 & 96 BPM & 97.1 BPM \\ \hline
+		6 & 87 BPM & 88.3 BPM \\ \hline
+		7 & 103 BPM & 102.9 BPM \\ \hline
+		8 & 74 BPM & 72.9 BPM \\ \hline
+		9 & 69 BPM & 69.8 BPM \\ \hline
+		10 & 78 BPM & 78.2 BPM \\ \hline
+	\end{tabular}
+\end{table}
+
+Tabel \ref{tabel-data-perbandingan-emd-hilbert} menunjukkan hasil perbandingan data ECG yang sudah diolah menggunakan algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform. Berdasarkan tabel tersebut, dapat dilihat bahwa algoritma ini memiliki akurasi yang sudah sangat baik dalam menghitung BPM untuk setiap data. Namun tetap ada kekeliruan dalam menentukan BPM dimana algoritma ini masih belum dapat menangani data sinyal ECG dengan noise yang tinggi. Keunggulan dari algoritma ini tidak lain adalah kemampuan untuk menentukan r-peak yang baik pada data ECG yang bersih sehingga menghasilkan nilai BPM yang akurat. Kesalahan penentuan r-peak pada algoritma ini dapat dilihat pada gambar berikut.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.8]{gambar/sinyal_EMD_Hilbert.png}
+	% Keterangan gambar yang diinputkan
+	\captionsetup{justification=centering}
+	\caption{Visualisasi Data ECG Menggunakan Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform}
+	% Label referensi dari gambar yang diinputkan
+	\label{sinyal-EMD}
+\end{figure}
+
+Gambar \ref{sinyal-EMD} menampilkan ketidakakuratan algoritma dalam penentuan r-peak, dimana program mendeteksi gelombang S dan bukan gelombang R. Hal ini terjadi dikarenakan algoritma membaca semua data dengan nilai tertinggi tanpa melihat data tersebut negatif atau positif. Akibatnya, ketika gelombang S memiliki simpangan negatif yang lebih besar secara absolut dibandingkan simpangan positif gelombang R, algoritma akan salah mengidentifikasikannya. Untuk memperbaiki hal ini, algoritma perlu dimodifikasi agar secara spesifik mencari nilai maksimum lokal yang bersifat positif dalam setiap jendela pencarian, sehingga dapat dengan akurat membedakan R-peak dari defleksi negatif lainnya.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.8]{gambar/sinyal_EMD_hilbert_2.png}
+	% Keterangan gambar yang diinputkan
+	\captionsetup{justification=centering}
+	\caption{Visualisasi Data ECG Menggunakan Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform 2}
+	% Label referensi dari gambar yang diinputkan
+	\label{sinyal-EMD-2}
+\end{figure}
+
+Gambar \ref{sinyal-EMD-2} menunjukkan kesalahan deteksi r-peak pada awal data. Kesalahan deteksi R-peak di awal data merupakan artefak batas, atau dikenal sebagai edge effect, yang timbul dari proses analisis sinyal itu sendiri dan bukan dari detak jantung asli. Fenomena ini diawali oleh filter digital yang dapat menciptakan osilasi buatan saat mencoba memproses titik data pertama tanpa informasi sebelumnya. Namun, penyebab yang lebih dominan dalam algoritma ini adalah metode Empirical Mode Decomposition (EMD), di mana proses matematis untuk membentuk 'amplop' sinyal menjadi tidak stabil di tepi data, sehingga menghasilkan lonjakan palsu yang signifikan. Lonjakan buatan inilah yang kemudian salah diinterpretasikan oleh langkah-langkah selanjutnya dalam algoritma sebagai sebuah R-peak yang valid.
+
+\section{Pengujian Kinerja}
+\subsection{Pengujian Aplikasi Dalam Penanganan Data Yang Banyak}
+
+Dalam menampilkan data ECG dengan jumlah data yang bisa dikatakan sangat banyak, perlu dilakukan penyesuaian yang sangat besar pada aplikasi mobile diantaranya ada pada bagaimana aplikasi menampilkan sinyal ECG. cara kerja aplikasi mobile dalam menampilkan sinyal ECG pada UI yaitu dengan menampilkan dan menyatukan garis berdasarkan data CSV yang diterima serta lokasi r-peak. Data tersebut akan diproses berulang-ulang jika sinyal ECG digeser kekiri atau kanan pada aplikasi mobile menyebabkan perulangan terus-menerus yang mengakibatkan penggunaan sumber daya pada perangkat naik dan akibatnya program akan lag.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.77]{gambar/ui_data_banyak.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Data Banyak Pada Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{tampilan-data-banyak}
+\end{figure}
+
+Gambar \ref{tampilan-data-banyak} menunjukkan bagaimana aplikasi akan terlihat jika diberi data yang sangat banyak, terlihat pada gambar \ref{tampilan-data-banyak} menampilkan jumlah r-peak yang cukup banyak menandakan kalau data tersebut sangat banyak untuk dapat ditampung pada aplikasi mobile. Oleh Karena itu dilakukan penerapan beberapa algoritma optimasi pada program.\\
+
+Salah satunya yaitu LRU (\emph{Least Recently Used}) \emph{caching} yang dilakukan dengan menyimpan maksimal 10 chunks data dalam cache dan secara otomatis menghapus chunk yang paling lama tidak diakses ketika cache penuh. Sistem ini bekerja dengan \emph{queue} untuk melacak urutan akses dan \emph{map} untuk menyimpan data, sehingga mengurasi operasi loading secara berulang dari memori.
+
+Selain itu ada juga optimalisasi utama yang diimplementasikan adalah sistem \emph{Level Of Detail} atau LOD. Optimalisasi ini menggunakan algoritma rendering adaptif berdasarkan tingkat \emph{zoom} yang aktif. Ketika pengguna elakukan \emph{zoom out} pada grafik ECG, program akan secara otomatis beralih mode rendering dengan detail yang lebih rendah yang mengelompokkan beberapa titik data menjadi satu nilai rata-rata, sehingga mengurangi penggunaan sumber daya berlebih pada perangkat keras yang digunakan. Penerapan algoritma optimasi ini meningkatkan frame rate aplikasi hingga 300\% sehingga aplikasi dapat menampung dataset dengan jumlah yang banyak.
+
+\subsection{Pengujian kinerja Aplikasi Mobile}
+Pengujian kinerja aplikasi mobile bertujuan menganalisis sumber daya yang digunakan ketika aplikasi berjalan lalu menentukan apakah aplikasi sudah berjalan secara optimal atau bukan. Selain itu, pengujian ini memungkinkan penulis menganalisis kembali beberapa hal pada program aplikasi dan mengidentifikasi bagian yang perlu dioptimalkan agar aplikasi dapat berjalan dengan lebih baik lagi. Dalam melakukan pengujian aplikasi, penulis menggunakan perangkat mobile dengan informasi umum sebagai berikut.
+
+\begin{table}[H]
+    \centering
+    \caption{Spesifikasi Perangkat Mobile Yang Digunakan}
+    \label{tabel-spesifikasi-perangkat}
+    \begin{tabularx}{\textwidth}{| l | X |}
+        \hline
+        Durasi & 1.02 Menit \\ \hline
+        Aplikasi & test\_ecgreader-master \\ \hline
+        Device & ASUS ROG Phone 6 \\ \hline
+        CPU Cores & 8 (multicore processor)\\ \hline
+        Jenis processor & Qualcomm SM8475 Snapdragon 8+ Gen 1 \\ \hline
+        Kecepatan CPU & Octa-core (1x3.19 GHz Cortex-X2 dan 3x2.75 GHz Cortex-A710 dan 4x1.80 GHz Cortex-A510) \\ \hline
+        GPU & Adreno 730 \\ \hline
+    \end{tabularx}
+\end{table}
+
+beberapa hal yang diuji diantaranya adalah kecepatan respon backend, stress test terkait respon ui aplikasi, pengujian penggunaan memori dan pengujian penggunaan processor. Dalam stress test pengguna melakukan pengujian dengan cara melakukan beberapa hal pada aplikasi secara berulang selama satu menit seperti, perpindahan page secara cepat, scroll data pada visual data ecg dengan cepat secara berulang lalu kembali lagi ke page sebelumnya. hal tersebut dilakukan sehingga menghasilkan grafik visual sebagai berikut. test ini dirasa sudah cukup untuk mengukur kemampuan aplikasi pada perangkat keras yang digunakan. Selain itu aplikasi juga dirancang bergerak pada refresh rate sebesar 30Hz. Nilai Hz tersebut diatur agar aplikasi tidak terlalu banyak menggunakan sumber daya pada perangkat keras serta meminimalisir penggunaan baterai pada perangkat keras.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.25]{gambar/pengujian_CPU.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik Processor Setelah Pengujian}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik Processor Setelah Pengujian}
+\end{figure}
+
+Berdasarkan hasil pada gambar \ref{Grafik Processor Setelah Pengujian} \emph{System Trace} yang ditampilkan, aplikasi ECG reader menunjukkan performa yang cukup baik dalam pengujian kinerja selama periode waktu tertentu. Dari grafik CPU Usage yang terlihat, aplikasi menggunakan resources CPU dengan pola yang konsisten dan tidak menunjukkan lonjakan yang ekstrem, yang mengindikasikan bahwa aplikasi berjalan dengan efisien tanpa menyebabkan beban berlebih pada sistem.
+
+Hasil analisis terhadap 8 core CPU (CPU 0-7) pada \ref{Grafik Processor Setelah Pengujian} menunjukkan adanya pembagian beban kerja yang seimbang serta penyesuaian frekuensi yang dinamis. Peningkatan aktivitas yang teramati pada inti CPU tertentu pada waktu-waktu tertentu merupakan hal yang wajar. Hal ini terjadi sebagai respons sistem terhadap tugas yang membutuhkan komputasi tinggi, contohnya seperti pemrosesan data ECG. Selain itu, pola frekuensi yang berubah-ubah pada setiap inti menegaskan bahwa sistem manajemen daya Android berfungsi secara optimal. Sistem tersebut secara aktif menyesuaikan kecepatan inti, yaitu meningkatkannya saat menangani beban kerja berat dan menurunkannya saat dalam kondisi diam (idle) demi mencapai efisiensi daya.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.46]{gambar/pengujian_interaksi.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik Aktifitas UI Pada Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik Aktifitas UI Pada Aplikasi}
+\end{figure}
+
+Analisis interaksi pengguna pada gambar \ref{Grafik Aktifitas UI Pada Aplikasi} menunjukkan aktivitas yang berkelanjutan sepanjang waktu testing, terlihat dari garis merah muda (\emph{User}) dan hijau (\emph{Lifecycle}) yang menunjukkan aplikasi aktif merespons input pengguna dan mengelola siklus hidup aplikasi dengan baik. Bagian Display, Frames, SurfaceFlinger, dan VSYNC menampilkan pola yang teratur, yang menandakan bahwa rendering UI berjalan lancar dan frame rate aplikasi stabil, hal ini penting untuk memastikan pengalaman pengguna yang smooth tanpa lag atau stuttering.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.53]{gambar/pengujian_memori.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik Aktifitas Memori Pada Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik Aktifitas Memori Pada Aplikasi}
+\end{figure}
+
+Gambar \ref{Grafik Aktifitas Memori Pada Aplikasi} menyajikan rincian mengenai penggunaan memori dan aktivitas \emph{thread}, yang memberikan gambaran komprehensif tentang kinerja aplikasi \emph{ECG reader}. Dari aspek \emph{Process Memory}, tercatat bahwa aplikasi mengonsumsi total memori sebesar 258 MB. Alokasi ini terbagi menjadi 128 MB untuk \emph{Allocated memory}, 128 MB untuk \emph{File Mappings}, 8 MB untuk \emph{Shared memory}, dan 32 MB untuk \emph{Swapped-Out memory}. Konsumsi memori sebesar 258 MB ini dapat dikategorikan wajar untuk sebuah aplikasi \emph{mobile} yang berfungsi memproses data medis seperti ECG, mengingat adanya kemungkinan kebutuhan untuk menyimpan dan mengolah data sinyal dalam buffer berukuran besar.
+
+Analisis thread menunjukkan aplikasi mengelola 59 thread secara bersamaan, yang terlihat dari aktivitas intensif pada bagian test\_ecgreader dengan pola warna-warni yang menunjukkan berbagai jenis operasi berjalan secara concurrent. Thread management yang baik ini penting untuk aplikasi real-time seperti ECG reader yang perlu memproses data secara kontinyu tanpa blocking UI thread. Menariknya, bagian RenderThread menunjukkan "No data available", yang bisa mengindikasikan rendering UI berjalan sangat efisien atau sedang dalam keadaan idle selama periode pengukuran ini.
+
+Aktivitas GPU completion menampilkan pola yang konsisten dengan blok hijau dan ungu yang menunjukkan rendering grafis berjalan stabil, hal ini penting untuk aplikasi dengan grafik ECG real-time. Bagian binder processes (binder:12396\_1, binder:12396\_5, binder:12396\_3) menunjukkan komunikasi inter-process yang aktif, yang normal terjadi pada aplikasi Android yang berinteraksi dengan sistem services atau komponen lain. Pola aktivitas yang teratur pada semua binder processes menunjukkan tidak ada bottleneck dalam komunikasi sistem, dan aplikasi dapat berkomunikasi dengan efisien dengan layanan Android lainnya.
+
+Secara keseluruhan, profil memori dan thread ini menunjukkan aplikasi ECG reader memiliki arsitektur yang solid dengan penggunaan resources yang terkontrol. Penggunaan memori yang stabil tanpa lonjakan signifikan menunjukkan tidak ada memory leak yang serius, sementara aktivitas thread yang terdistribusi dengan baik menandakan aplikasi dapat menangani multiple tasks secara efisien. Untuk pengujian kinerja lebih lanjut, akan berguna untuk memonitor aplikasi dalam skenario stress testing dengan data ECG yang lebih besar atau penggunaan jangka panjang untuk memastikan stabilitas memori dan performance thread management tetap optimal.
+
+Demi menganalisis kinerja aplikasi dengan lebih luas, penulis menggunakan dua perangkat keras yang berbeda dengan spesifikasi sebagai berikut.
+
+\begin{table}[H]
+    \centering
+    \caption{Spesifikasi Perangkat Mobile Ke-2 Yang Digunakan}
+    \label{tabel-spesifikasi-perangkat-2}
+    \begin{tabularx}{\textwidth}{| l | X |}
+        \hline
+        Durasi & 1 Menit \\ \hline
+        Aplikasi & test\_ecgreader-master \\ \hline
+        Device & Xiaomi Redmi 9 \\ \hline
+        CPU Cores & 8 (multicore processor)\\ \hline
+        Jenis processor & Mediatek MT6769V/CU Helio G80 (12 nm)\\ \hline
+        Kecepatan CPU & Octa-core (2x2.0 GHz Cortex-A75 dan 6x1.8 GHz Cortex-A55) \\ \hline
+        GPU & Mali-G52 MC2\\ \hline
+    \end{tabularx}
+\end{table}
+
+vv
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.46]{gambar/grafik_kinerja_2.jpg}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik Aktifitas Processor Perangkat Kedua Pada Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik Aktifitas Processor Perangkat Kedua Pada Aplikasi}
+\end{figure}
+
+Gambar \ref{Grafik Aktifitas Processor Perangkat Kedua Pada Aplikasi} menunjukkan penggunaan sumber daya pada perangkat kedua selama dilakukan stresstest selama satu menit pada perangkat kedua. Terlihat penggunaan CPU pada perangkat relatif rendah dengan rata\-rata penggunaan dibawah 30\%, selain itu tidak terlihat juga spike atau lonjakan penggunaan CPU yang ekstrem atau \emph{sustained high usage}.
+
+Namun ada beberapa hal yang perlu diperhatikan terkait grafik penggunaan pada gambar \ref{Grafik Aktifitas Processor Perangkat Kedua Pada Aplikasi}. Ada beberapa periode dengan aktivitas CPU yang lebih tinggi, terutama pada di core tertentu. Dapat dilihat core 1, 2, 6, dan 7 menunjukkan aktivitas yang lebih konsisten dibandingkan dengan core lainnya, terutama pada core 6 dan 7 yang menunjukkan aktifitas yang lebih tinggi dari core lainnya. hal ini kemungkinan terjadi dikarenakan core tersebut menangani UI utama dan background task dan mengakibatkan sedikit lompatan atau \emph{gap} ketika melakukan rendering. Namun dalam hal penggunaan processor, gambar \ref{Grafik Aktifitas Processor Perangkat Kedua Pada Aplikasi} membuktikan aplikasi berjalan cukup optimal pada perangkat keras dengan spesifikasi yang lebih rendah dan sepertinya perlu melakukan beberapa pengoptimalan lagi.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.36]{gambar/grafik 2_kinerja_2.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik kedua Aktifitas Perangkat Kedua Pada Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik kedua Aktifitas Perangkat Kedua Pada Aplikasi}
+\end{figure}
+
+Berdasarkan hasil profiling pada gambar \ref{Grafik kedua Aktifitas Perangkat Kedua Pada Aplikasi}, analisis penggunaan memori (RSS) menunjukkan jejak memori total aplikasi berada di sekitar 256 MB. Distribusi ini terdiri dari kurang lebih 128 MB untuk memori yang dialokasikan (allocated) dan 128 MB untuk pemetaan file (file mappings), dengan sekitar 1 MB merupakan memori bersama (shared). Selama sesi profiling, penggunaan memori terpantau cukup stabil dengan pola alokasi yang konsisten. Hal ini menunjukkan tidak ada indikasi kebocoran memori (memory leak) yang signifikan selama pengujian berlangsung.
+
+Dari sisi kinerja thread, analisis terhadap total 70 thread menunjukkan beberapa pola aktivitas yang menonjol. Thread utama aplikasi (test\_ecgreader) menunjukkan aktivitas yang tinggi dan konsisten, mengindikasikan adanya pembaruan antarmuka pengguna (UI) yang sering, dengan beberapa periode aktivitas yang sangat intensif. Kinerja ini didukung oleh RenderThread yang aktivitasnya moderat dan konsisten tanpa adanya penyumbatan (blocking) berarti. Namun, perhatian khusus tertuju pada thread 1.raster yang menunjukkan aktivitas sangat tinggi dan berkelanjutan. Pola ini mengindikasikan beban kerja rasterisasi yang berat, yang berpotensi menjadi bottleneck performa, terutama saat menangani UI yang kompleks. Sementara itu, thread lain seperti GPU completion menunjukkan pola penggunaan GPU yang wajar dan efisien secara episodik, dan aktivitas thread Binder berada dalam level normal untuk komunikasi sistem Android.
+
+Berdasarkan observasi tersebut, teridentifikasi beberapa potensi masalah yang perlu diperhatikan. Pertama, jumlah 70 thread tergolong tinggi untuk sebuah aplikasi mobile, yang dapat menyebabkan saturasi thread dan mengurangi efisiensi. Aktivitas tinggi pada main thread juga menguatkan dugaan adanya operasi yang bersifat blocking yang dapat mengganggu responsivitas aplikasi. Kedua, beban berlebih pada raster thread menjadi perhatian utama, karena aktivitasnya yang terus-menerus tinggi dapat menyebabkan kelambatan dalam proses penggambaran (drawing) UI. Terakhir, tercatatnya 64 MB memori yang dikeluarkan ke swap (swapped-out) merupakan indikator jelas adanya tekanan pada memori sistem (memory pressure). Kondisi ini dapat menurunkan performa secara keseluruhan karena sistem terpaksa mengakses penyimpanan yang lebih lambat untuk data yang seharusnya berada di RAM.
+
+
+\subsection{Pengujian Kinerja Website}
+
+Dalam melakukan uji coba kinerja website penulis melakukan beberapa konfigurasi seperti, menjalankan website masih dalam lingkup lokal, menggunakan library locust untuk menguji website, serta menetapkan test sebanyak 500 (lima ratus) user dengan 2 tahap berbeda. Yang pertama test sebelum menerapkan berapa optimalisasi dan yang kedua test setelah menerapkan beberapa optimalisasi. 
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.44]{gambar/hasil_ujiweb_1.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik Hasil Pengujian Sebelum Optimasi Web}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik Hasil Pengujian Sebelum Optimasi Web}
+\end{figure}
+
+Gambar \ref{Grafik Hasil Pengujian Sebelum Optimasi Web} menampilkan grafik kinerja pada website sebelum dilakukan optimasi, Sangat jelas website mengalami beberapa kegagalan seperti website berhenti merespons secara total dan menghasilkan banyak error saat beban pengguna menyentuh 400 (empat ratus) user. 
+
+Terlihat RPS (\emph{Request Per Second}) yang bertanda garis hijau naik seiring dengan jumlah pengguna mencapai puncak sekitar 35 hingga 40 RPS. Namun dipertengahan garis merah atau \emph{failure} secara spontan melonjak tajam menandakan terjadi kegagalan ketika user mencapai 300-400 user. Ini disebabkan oleh tercapainya batas koneksi yang dapat ditampung dari sisi server web atau batas koneksi yang dapat ditampung oleh postgresql mengakibatkan lonjakan grafik garis merah dan membuat website tidak merespon sama sekali. Maka dari pada itu penerapan optimalisasi perlu dilakukan, salah satunya ialah penggunaan \emph{database connection pool} dengan mengandalkan \emph{threaded connection pool} dan \emph{psycopg2},yang dikonfigurasikan dengan minimal 10 koneksi dan maksimal 90 koneksi menyesuaikan dengan kemampuan postgresql. Selain itu juga ada penerapan manajemen server production dengan menggunakan \emph{waitress} sebagai WSGI server. \emph{Waitress} dikonfigurasi dengan 100 \emph{thread worker} dan limit koneksi sebesar 1200, memungkinkan aplikasi menangani hingga 1000 permintaan bersamaan dengan efisien
+
+Optimalisasi resource management diterapkan melalui automatic connection lifecycle management, dimana setiap request otomatis mendapatkan koneksi dari pool melalui Flask's application context (g object), dan koneksi otomatis dikembalikan ke pool setelah request selesai. Sistem ini mencegah connection leak yang bisa menyebabkan aplikasi kehabisan koneksi database.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.5]{gambar/hasil_ujiweb_2.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Grafik Hasil Pengujian Setelah Optimasi Web}
+	% Label referensi dari gambar yang diinputkan
+	\label{Grafik Hasil Pengujian Setelah Optimasi Web}
+\end{figure}
+
+Setelah dilakukan beberapa penerapan optimasi untuk penggunaan website dan melakukan pengujian kembali dengan mengunakan konfigurasi yang sama, telah menghasilkan grafik pada gambar \ref{Grafik Hasil Pengujian Setelah Optimasi Web}. Seperti pada pengujian pertama, pada saat awal RPS akan naik dengan tinggi. Namun setelah menyentuh beberapa user website tidak lagi crash, RPS menjadi tidak stabil dan cenderung menurun antara 10-20 RPS, meskipun lonjakan user terus meningkat program mengatasi dengan membatasi permintaan yang masuk sehingga mengakibatkan kecepatan respon melambat.
+
+Dengan mengubah jumlah batas koneksi, maka website telah menghilangkan penyebab utama error pada website. Dengan ini dapat dilihat bagaimana website bertindak ketika dibawah tekanan. Aplikasi tidak lagi menolak koneksi melainkan menurunkan kecepatan pemrosesan yang mengakibatkan respon website lebih lambat namun masih menerima request tanpa mengakibatkan error. Penerapan optimalisasi program juga dapat dilihat pada \ref{Grafik Hasil Pengujian Setelah Optimasi Web} yang menunjuk pada \emph{50th percentile} dengan garis oranye memiliki waktu respon untuk user rata-rata yang dari awalnya 1 detik menjadi lebih dari 20 detik. Selain itu \emph{95th percentile} dengan garis berwarna ungu memiliki waktu respon untuk 5\% pengguna paling lambar naik secara eksponensial hingga hampir 50 detik. jarak antara kedua garis grafik tersebut mengindikasikan bahwa sistem sedang \emph{overload} dikarenakan banyaknya request tidak dapat diatasi dengan baik oleh website.
+
+\emph{Overload} pada website bukan hanya diakibatkan oleh banyaknya user yang masuk, namun banyak juga user yang melakukan operasi kalkulasi lainnya sehingga lonjakkan request terpantau sangat tinggi ketika pengujian dimulai yang mengakibatkan kegagalan pada website dikarenakan seluruh sumber daya yang tersedia sudah digunakan dan tidak tersisa lagi.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.36]{gambar/bukti_failure_website.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan \emph{Failure} Pada Website}
+	% Label referensi dari gambar yang diinputkan
+	\label{Tampilan Failure Pada Website}
+\end{figure}
+
+Berdasarkan bukti kegagalan pada gambar \ref{Tampilan Failure Pada Website}. \emph{Failure} terjadi dengan menampilan \emph{HTTPError('500 Server Error: Internal Server Error')} yang menandakan kalau hal tersebut bukanlah error pada koneksi melainkan ketidakoptimalan pada program website untuk menangani request sebanyak itu. Website memang belum dirancang untuk bisa menerima pengguna dalam jumlah yang sangat banyak namun ini membuktikan tujuan selanjutnya agar dapat menciptakan website yang dapat diakses oleh banyak pengguna sekaligus.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.29]{gambar/bukti_failure_website_2.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan RPS pada endpoint}
+	% Label referensi dari gambar yang diinputkan
+	\label{Tampilan RPS pada endpoint}
+\end{figure}
+
+Gambar \ref{Tampilan RPS pada endpoint} menampilkan berapa banyak endpoint yang sudah digunakan pada saat melakukan pengujian pada website. Terlihat rata-rata waktu respon yang dibutuhkan untuk setiap endpoint sangat tinggi, dengan waktu lebih dari 5 detik. dari total 3446 (tiga ribu empat ratus empat puluh enam) request, terdapat sebanyak 132 (seratus tiga puluh dua) kegagalan yang terjadi selama pengujian. Berdasarkan bukti kegagalan tersebut, website memiliki kondisi yang bernama \emph{"gridlock"} atau kemacetan total. Permintaan masuk, tetapi karena setiap permintaan membutuhkan waktu yang sangat lama untuk diproses (10-40 detik), antrian menjadi sangat panjang. Akhirnya, beberapa permintaan dalam antrian menunggu terlalu lama dan gagal karena server kehabisan sumber daya (memori/CPU) saat mencoba memproses terlalu banyak hal berat secara bersamaan, yang menyebabkan crash internal (error 500).
+
+Oleh karena itu program website dapat dikatakan belum optimal dikarenakan operasi-operasi yang ada pada program masih dijalankan dalam kondisi sinkron sehingga mengakibatkan kemacetan total pada server dan berakhir menjadi sebuah error. hal ini mungkin saja tidak terjadi jika program dibuat dalam bentuk asinkron sehingga perangkat keras pada server dapat dengan mudah mengontrol banyak pengguna pada website dengan lancar dan error yang lebih sedikit.
+
+\begin{comment}
+\section*{}
+Berbagai metodologi yang diterapkan.
+\section{Pengujian Terhadap Gausian Noise}
+\lipsum[1]
+\section{Pengujian Terhadap dst...}
+\subsection{dst1..}
+\lipsum[2]
+\subsection{dst2}
+\lipsum[3]
+\end{comment}

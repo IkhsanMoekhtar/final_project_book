@@ -1,0 +1,274 @@
+\begin{thebibliography}{10}
+
+\bibitem{gambarjantung}
+{Roboguru Ruangguru}.
+\newblock {Gambarkanlah dengan rapi diagram yang menunjukkan struktur internal
+  jantung manusia dilengkapi dengan...}, {2025}.
+\newblock [Online; diakses 12-Juli-2025].
+
+\bibitem{sinyalECG}
+Alaa Eleyan and Ebrahim Alboghbaish.
+\newblock Electrocardiogram signals classification using deep-learning-based
+  incorporated convolutional neural network and long short-term memory
+  framework.
+\newblock {\em Computers}, 13(2), 2024.
+
+\bibitem{gelombangPQRS}
+{Heartology Cardiovascular Hospital}.
+\newblock Heartology cardiovascular hospital - true centers of excellence in
+  cardiovascular, 2025.
+\newblock Accessed: Jul. 12, 2025.
+
+\bibitem{algoritmapantompkins}
+Seyed~Reza Razavi, Tyler Szun, Alexander~C. Zaremba, Ashish~H. Shah, and Zahra
+  Moussavi.
+\newblock 1-year mortality prediction through artificial intelligence using
+  hemodynamic trace analysis among patients with st elevation myocardial
+  infarction.
+\newblock {\em Medicina}, 60(4), 2024.
+
+\bibitem{ilustrasi_pantompkin}
+Harishchandra Dubey, Nicholas Constant, Admir Monteiro, Mohammadreza Abtahi,
+  Debanjan Borthakur, Leslie Mahler, Yan Sun, Qing Yang, and Kunal Mankodiya.
+\newblock {\em Fog Computing in Medical Internet-of-Things: Architecture,
+  Implementation, and Applications}, pages 11--25.
+\newblock 06 2017.
+
+\bibitem{ilustrasi_EMD}
+Lahcen el~Bouny, Mohammed Khalil, and Adib Abdellah.
+\newblock Ecg signal filtering based on ceemdan with hybrid interval
+  thresholding and higher order statistics to select relevant modes.
+\newblock {\em Multimedia Tools and Applications}, 78, 05 2019.
+
+\bibitem{ilustrasi_hilbert_envelope}
+David Worrall and Norberto Degara~Quintela.
+\newblock Detecting components of an ecg signal for sonification.
+\newblock 06 2014.
+
+\bibitem{indonesia2019jantung}
+{Kementerian Kesehatan Republik Indonesia}.
+\newblock Pedoman nasional pelayanan kedokteran: Tata laksana sindrom koroner
+  akut, 2018.
+\newblock The document was ratified in 2018. It classifies stable coronary
+  heart disease and acute coronary syndromes.
+
+\bibitem{asmaranida2024telemedicine}
+Meidini~Alma Asmaranida.
+\newblock Aplikasi telemedicine pasien jantung yang dilengkapi sensor wireless
+  ecg.
+\newblock Undergraduate thesis, [Nama Universitas], 2024.
+\newblock Sistem telemedicine dengan sensor AD8232 dan Arduino untuk monitoring
+  jantung.
+
+\bibitem{asmaradara2024auskultasi}
+Visco~Octavia Asmaradara.
+\newblock Pembuatan aplikasi mobile untuk telekonsultasi berbasis rekaman suara
+  auskultasi jantung dan paru-paru.
+\newblock Undergraduate thesis, [Nama Universitas], 2024.
+\newblock Aplikasi mobile Flutter untuk konsultasi kesehatan jarak jauh dengan
+  rekaman auskultasi.
+
+\bibitem{xie2020biomedical}
+Chen Xie.
+\newblock {\em Biomedical Signal Processing: An ECG Application}, pages
+  285--303.
+\newblock 08 2020.
+
+\bibitem{indarti2019identifikasi}
+Indarti Indarti.
+\newblock Identifikasi faktor kejadian penyakit jantung koroner terhadap wanita
+  usia dibawah atau sama dengan 50 tahun di rumah sakit haji surabaya.
+\newblock Undergraduate thesis, Universitas Muhammadiyah Surabaya, 2019.
+
+\bibitem{townsend2021sabiston}
+Courtney~M. Townsend, R.~Daniel Beauchamp, B.~Mark Evers, and Kenneth~L.
+  Mattox.
+\newblock {\em Sabiston Textbook of Surgery: The Biological Basis of Modern
+  Surgical Practice}.
+\newblock Elsevier, 21st edition, 2021.
+
+\bibitem{Airlangga2013}
+{Fakultas Kedokteran Universitas Airlangga}.
+\newblock Profil kardiologi dan kedokteran vaskular, 2013.
+
+\bibitem{halodoc2021ekg}
+{Halodoc}.
+\newblock Elektrokardiogram (ekg), 2021.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{heart2015ecg}
+{American Heart Association}.
+\newblock Electrocardiogram (ecg or ekg), 2015.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{IBM2023MobileDev}
+{IBM Technology}.
+\newblock Mobile application development: An introduction, 2023.
+\newblock Accessed: 04-Jul-2025.
+
+\bibitem{AlgoritmaPan-Tompkins}
+M.~A. Hashima, Y.~W.~H. Haub, and R.~Baktheric.
+\newblock Efficient qrs complex detection algorithm implementation on soc-based
+  embedded system.
+\newblock {\em Jurnal Teknologi (Sciences and Engineering)}, 78(7-5):49--58,
+  2016.
+
+\bibitem{Pan-Tompkins}
+J.~Pan and W.~J. Tompkins.
+\newblock A real-time qrs detection algorithm.
+\newblock {\em IEEE Transactions on Biomedical Engineering},
+  BME-32(3):230--236, 1985.
+
+\bibitem{EMD}
+Lahcen el~Bouny, Mohammed Khalil, and Adib Abdellah.
+\newblock Ecg signal filtering based on ceemdan with hybrid interval
+  thresholding and higher order statistics to select relevant modes.
+\newblock {\em Multimedia Tools and Applications}, 78, 05 2019.
+
+\bibitem{hilbert_envelope}
+David Worrall and Norberto Degara~Quintela.
+\newblock Detecting components of an ecg signal for sonification.
+\newblock 06 2014.
+
+\bibitem{Stonebraker1986}
+M.~Stonebraker and L.~A. Rowe.
+\newblock The design of postgres.
+\newblock {\em ACM SIGMOD Record}, 15(2):340--355, 1986.
+
+\bibitem{Obe2021}
+R.~Obe and L.~Hsu.
+\newblock {\em PostGIS in Action}.
+\newblock Manning Publications, 3rd edition, 2021.
+
+\bibitem{PostgreSQL2022}
+{PostgreSQL Global Development Group}.
+\newblock Postgresql 14.11 documentation, 2023.
+\newblock Accessed on 2024-10-29. Note: Version 14.0 was released in 2021, this
+  entry is updated to reflect current documentation.
+
+\bibitem{Parra2018}
+Victor Parra-Fuente and Malka~N. Halgamuge.
+\newblock {\em Performance Evaluation of Big Data and Business Intelligence
+  Open Source Tools: Pentaho and Jaspersoft}, pages 147--176.
+\newblock 01 2018.
+
+\bibitem{Wilson2022}
+Henrietta Dombrovskaya, Boris Novikov, and Anna Bailliekova.
+\newblock {\em PostgreSQL query optimization: the ultimate guide to building
+  efficient queries}.
+\newblock Apress, 2021.
+
+\bibitem{PostgreSQLDocsExtend}
+{PostgreSQL Global Development Group}.
+\newblock Chapter 39. extending sql, 2025.
+\newblock Accessed: 04-Jul-2025.
+
+\bibitem{Richardson2018}
+Chris Richardson.
+\newblock {\em Microservices Patterns: With examples in Java}.
+\newblock Manning Publications, 2018.
+
+\bibitem{DockerHubPostgres}
+{Docker Community}.
+\newblock Postgres - docker official image, 2025.
+\newblock Accessed: 04-Jul-2025.
+
+\bibitem{Salunke2024Benchmark}
+Salunke~Sanket Vilas and Ouda Abdelkader.
+\newblock A performance benchmark for the postgresql and mysql databases.
+\newblock {\em Future Internet}, 16(10):382, 2024.
+
+\bibitem{Karwin2010SQLAntipatterns}
+Bill Karwin.
+\newblock {\em SQL Antipatterns: Avoiding the Pitfalls of Database
+  Programming}.
+\newblock The Pragmatic Programmers, 2010.
+
+\bibitem{PGDG2024}
+{PostgreSQL Global Development Group}.
+\newblock Roadmap, 2024.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{lutz2019}
+M.~Lutz.
+\newblock {\em Learning Python}.
+\newblock O'Reilly Media, 5th edition, 2013.
+\newblock The provided year was 2019, but the 5th edition was published in
+  2013.
+
+\bibitem{ramalho2015}
+L.~Ramalho.
+\newblock {\em Fluent Python: Clear, Concise, and Effective Programming}.
+\newblock O'Reilly Media, 2015.
+
+\bibitem{grinberg2018}
+M.~Grinberg.
+\newblock {\em Flask Web Development: Developing Web Applications with Python}.
+\newblock O'Reilly Media, 2nd edition, 2018.
+
+\bibitem{forcier2008}
+J.~Forcier, P.~Bissex, and W.~Chun.
+\newblock {\em Python Web Development with Django}.
+\newblock Addison-Wesley Professional, 2008.
+
+\bibitem{FlaskDocumentation2025}
+{The Pallets Projects}.
+\newblock Flask documentation, 2025.
+\newblock Accessed: 05-Jul-2025.
+
+\bibitem{Copperwaite2015LearningFlask}
+Matt Copperwaite.
+\newblock {\em Learning Flask Framework}.
+\newblock Packt Publishing, 2015.
+
+\bibitem{Dwyer2018FlaskWebServices}
+Gareth Dwyer.
+\newblock {\em Flask: Building Python Web Services}.
+\newblock Packt Publishing, 2018.
+
+\bibitem{jadhav2019}
+M.~A. Jadhav and B.~R. Sonar.
+\newblock Framework for python web application development: A comparative
+  study.
+\newblock {\em International Journal of Innovative Technology and Exploring
+  Engineering}, 8(9S2):745--752, 2019.
+
+\bibitem{techempower2020}
+{TechEmpower}.
+\newblock Web framework benchmarks round 19, 2020.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{owasp2019}
+{OWASP}.
+\newblock Owasp top ten, 2021.
+\newblock Accessed: 29-Oct-2024. The 2019 reference was updated to the latest
+  version which is 2021.
+
+\bibitem{locust2024github}
+{Locust Contributors}.
+\newblock Locust: An open-source load testing tool, 2024.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{betterstack2024locust}
+{Better Stack Community}.
+\newblock Locust explained: The ultimate guide to load testing in python, 2024.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{blazemeter2024locust}
+{BlazeMeter}.
+\newblock The definitive guide to locust load testing, 2024.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{pflb2022locust}
+{PFLB}.
+\newblock Performance and load testing using locust, web interface, scenarios,
+  statistics, November 2022.
+\newblock Accessed: 29-Oct-2024.
+
+\bibitem{microsoft2024azure}
+{Microsoft Learn}.
+\newblock Quickstart: Create a load test with locust - azure load testing,
+  2024.
+\newblock Accessed: 29-Oct-2024.
+
+\end{thebibliography}

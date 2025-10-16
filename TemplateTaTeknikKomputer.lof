@@ -1,0 +1,51 @@
+\babel@toc {english}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Gambar jantung Manusia \cite {gambarjantung}}}{6}{figure.caption.4}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Contoh Sinyal ECG \cite {sinyalECG}}}{7}{figure.caption.5}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Contoh Gelombang ECG \cite {gelombangPQRS}}}{8}{figure.caption.6}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces Diagram Algoritma Pan-Tompkins\cite {algoritmapantompkins}}}{9}{figure.caption.7}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces Ilustrasi Algoritma Pan-Tompkins \cite {ilustrasi_pantompkin}}}{12}{figure.caption.8}%
+\contentsline {figure}{\numberline {2.6}{\ignorespaces Cara Kerja EMD \cite {ilustrasi_EMD}}}{13}{figure.caption.9}%
+\contentsline {figure}{\numberline {2.7}{\ignorespaces Cara Kerja Algoritma Hilbert Envelope \cite {ilustrasi_hilbert_envelope}}}{15}{figure.caption.10}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Diagram Blok}}{25}{figure.caption.11}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces ERD Aplikasi}}{26}{figure.caption.12}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Activity Diagram Aplikasi}}{27}{figure.caption.13}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Diagram API}}{28}{figure.caption.14}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Desain Website}}{30}{figure.caption.15}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Desain Wireframe Dasboard Aplikasi Mobile}}{31}{figure.caption.16}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Desain Akhir Dasboard Aplikasi Mobile}}{31}{figure.caption.17}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Tampilan Data ECG}}{32}{figure.caption.18}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Tampilan Input Data ECG Pada Website}}{33}{figure.caption.19}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Tampilan Data ECG Pada Program Python}}{35}{figure.caption.20}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces Diagram Alir Preprocessing Data SCP-ECG}}{35}{figure.caption.21}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces Diagram Alir Visualisasi Data SCP-ECG}}{37}{figure.caption.23}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Diagram Alir Kalkulasi Data SCP-ECG}}{38}{figure.caption.24}%
+\contentsline {figure}{\numberline {3.14}{\ignorespaces Visualisasi Data Melalui Aplikasi Mobile}}{40}{figure.caption.25}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Tampilan Data ECG Pada Aplikasi Healforce}}{41}{figure.caption.26}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Tampilan Data ECG Pada Program Python}}{42}{figure.caption.27}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Tampilan Data Pada Aplikasi Mobile}}{43}{figure.caption.29}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Sinyal ECG Dengan Data Setelah Olahraga}}{44}{figure.caption.30}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Grafik Perbandingan Data Asli Dengan Aplikasi Mobile}}{45}{figure.caption.32}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Proses Kalkulasi BPM}}{46}{figure.caption.33}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Perbandingan Visual Data Aplikasi Mobile dan Asli}}{47}{figure.caption.34}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Grafik Akurasi Data ECG Menggunakan Algoritma Pan Tompkins}}{48}{figure.caption.36}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Visualisasi Data ECG Menggunakan Algoritma Pan Tompkins}}{48}{figure.caption.37}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Grafik Perbandingan Data ECG Menggunakan Algoritma Envelope-Based Adaptive Peak Detection}}{49}{figure.caption.39}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Visualisasi Data ECG Menggunakan Algoritma Envelope-Based Adaptive Peak Detection}}{50}{figure.caption.40}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Grafik Perbandingan Data ECG Menggunakan Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform}}{51}{figure.caption.42}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Visualisasi Data ECG Menggunakan Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform}}{52}{figure.caption.43}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Visualisasi Data ECG Menggunakan Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform 2}}{52}{figure.caption.44}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Tampilan Data Banyak Pada Aplikasi}}{53}{figure.caption.45}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Grafik Processor Setelah Pengujian}}{55}{figure.caption.47}%
+\contentsline {figure}{\numberline {4.17}{\ignorespaces Grafik Aktifitas UI Pada Aplikasi}}{55}{figure.caption.48}%
+\contentsline {figure}{\numberline {4.18}{\ignorespaces Grafik Aktifitas Memori Pada Aplikasi}}{56}{figure.caption.49}%
+\contentsline {figure}{\numberline {4.19}{\ignorespaces Grafik Aktifitas Processor Perangkat Kedua Pada Aplikasi}}{57}{figure.caption.51}%
+\contentsline {figure}{\numberline {4.20}{\ignorespaces Grafik kedua Aktifitas Perangkat Kedua Pada Aplikasi}}{58}{figure.caption.52}%
+\contentsline {figure}{\numberline {4.21}{\ignorespaces Grafik Hasil Pengujian Sebelum Optimasi Web}}{59}{figure.caption.53}%
+\contentsline {figure}{\numberline {4.22}{\ignorespaces Grafik Hasil Pengujian Setelah Optimasi Web}}{60}{figure.caption.54}%
+\contentsline {figure}{\numberline {4.23}{\ignorespaces Tampilan \emph {Failure} Pada Website}}{61}{figure.caption.55}%
+\contentsline {figure}{\numberline {4.24}{\ignorespaces Tampilan RPS pada endpoint}}{62}{figure.caption.56}%
+\addvspace {10\p@ }

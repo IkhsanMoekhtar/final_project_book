@@ -1,0 +1,54 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: TemplateTaTeknikKomputer.aux
+Reallocating 'name_of_file' (item size: 1) to 6 items.
+The style file: unsrt.bst
+Reallocating 'name_of_file' (item size: 1) to 20 items.
+Database file #1: pustaka/pustaka.bib
+Warning--empty publisher in ilustrasi_pantompkin
+Warning--empty booktitle in ilustrasi_hilbert_envelope
+Warning--empty publisher in xie2020biomedical
+Warning--empty booktitle in hilbert_envelope
+Warning--empty publisher in Parra2018
+You've used 47 entries,
+            1791 wiz_defined-function locations,
+            686 strings with 10144 characters,
+and the built_in function-call counts, 7782 in all, are:
+= -- 639
+> -- 307
+< -- 3
++ -- 128
+- -- 81
+* -- 305
+:= -- 1226
+add.period$ -- 143
+call.type$ -- 47
+change.case$ -- 40
+chr.to.int$ -- 0
+cite$ -- 52
+duplicate$ -- 380
+empty$ -- 905
+format.name$ -- 81
+if$ -- 1803
+int.to.chr$ -- 0
+int.to.str$ -- 47
+missing$ -- 39
+newline$ -- 240
+num.names$ -- 47
+pop$ -- 261
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 170
+stack$ -- 0
+substring$ -- 163
+swap$ -- 69
+text.length$ -- 3
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 5
+while$ -- 58
+width$ -- 49
+write$ -- 490
+(There were 5 warnings)

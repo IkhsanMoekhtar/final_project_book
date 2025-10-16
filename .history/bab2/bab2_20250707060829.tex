@@ -1,0 +1,657 @@
+
+
+\chapter{KAJIAN PUSTAKA}
+% Ubah konten-konten berikut sesuai dengan isi dari tinjauan pustaka
+\section{Hasil penelitian/perancangan terdahulu}
+\subsection{Aplikasi \emph{Telemedicine} Pasien Jantung Yang Dilengkapi Sensor \emph{Wireless ECG} (Meidini Alma Asmaranida)}
+Penyakit jantung merupakan penyebab kematian nomor dua di Indonesia. Penyakit jantung koroner terdiri dari penyakit jantung koroner stabil tanpa gejala, angina pektoris stabil, dan sindrom koroner akut. Penyakit jantung koroner stabil tanpa gejala biasanya diketahui dari skrining, sedangkan angina pektoris stabil didapatkan gejala nyeri dada bila melakukan aktivitas yang melebihi aktivitas sehari-hari (INDONESIA, 2019) \cite{indonesia2019jantung}. Pengecekan terhadap kondisi jantung dapat dilakukan dengan alat ECG atau yang biasa disebut electrocardiogram. Implementasi telemedicine yang dilengkapi sensor ECG dapat digunakan untuk mengambil sinyal dengan sensor AD8232 lalu dikirimkan ke Arduino setelah itu data yang dikirimkan akan tersimpan pada database yang ada pada aplikasi dan dapat tersalurkan kepada aplikasi menggunakan bluetooth sehingga dokter dan pasien dapat melihat hasil dari pemeriksaan telemedicine ini \cite{asmaranida2024telemedicine}.
+
+
+\subsection{Pembuatan Aplikasi Mobile Untuk Telekonsultasi Berbasis Rekaman Suara Auskultasi Jantung Dan Paru-paru (Visco Octavia Asmaradara)}
+Penelitian ini berisi tentang pembuatan aplikasi mobile untuk pelayanan konsultasi kesehatan secara jarak jauh dengan basis rekaman suara auskultasi jantung dan paru-paru serta menggunakan \textit{Framework Flutter}. Aplikasi ini dibuat dengan tujuan membantu pelaksanaan proses pelayanan konmsultasi kesehatan secara online baik digunakan secara mandiri maupun klinik atau tempat praktik kesehatan yang menerapkan pelayanan konsultasi jarak jauh \cite{asmaradara2024auskultasi}.
+
+
+\subsection{\textit{Biomedical Signal Processing: An ECG Application }(Chen Xie)}
+Elektrokardiogram (EKG) merupakan sensor non-invasif berbiaya rendah yang mengukur konduksi melalui jantung. Dengan menginterpretasi morfologi EKG seseorang, para ahli klinis dapat menyimpulkan fungsi detak jantung yang mendasarinya, serta mendiagnosis ketidaknormalan yang terjadi. Selain itu, berbagai algoritma pemrosesan sinyal telah dikembangkan untuk memantau rekaman EKG secara otomatis bagi pasien dan tenaga medis, baik di dalam maupun di luar lingkungan klinis.
+Sifat periodik EKG menjadikannya sangat cocok untuk analisis berbasis frekuensi. Analisis wavelet, yang menggunakan osilator singkat untuk mengekstrak informasi dari berbagai bagian sinyal, telah terbukti sangat efektif. Bab ini mendemonstrasikan penerapan transformasi wavelet kontinu pada sinyal EKG multi-saluran dari pasien dengan aritmia. Informasi yang diekstrak digunakan untuk mengembangkan pengklasifikasi detak jantung berkinerja tinggi yang dapat membedakan berbagai jenis detak jantung normal dan tidak normal \cite{xie2020biomedical}.\\
+
+\section{Jantung}
+Jantung merupakan organ yang berfungsi memompa darah melalui pembuluh darah menuju seluruh tubuh demi kepentingan proses metabolisme pada tubuh. Sistem kardiovaskular terdiri dari darah, jantung, dan pembuluh darah.
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.80]{gambar/Jantung.png}
+  % Keterangan gambar yang diinputkan
+  \caption{Gambar jantung Manusia\\
+  sumber: https://roboguru.ruangguru.com/}
+  % Label referensi dari gambar yang diinputkan
+  \label{fig:jantung}
+\end{figure}
+Ukuran jantung dapat dikatakan relatif kecil. jantung biasanya memiliki ukuran dengan panjang 12cm, lebar 9cm, tebal 6cm, dan berat sekitar 250 gr pada wanita, dan 300 gr pada pria dewasa. posisi jantung terletak dalam rongga (dada) thorak pada area mediastinum diantara kedua paru-paru\cite{indarti2019identifikasi}.
+
+\section{kardiologi}
+Kardiologi adalah cabang ilmu kedokteran yang mana dikhususkan untuk mempelajari mengenai gangguan pada jantung dan pembuluh darah. Dokter spesialis yang mendalami ilmu ini disebut kardiolog, namun terdapat perbedaan perbedaan arti antara kardiolog dan ahli bedah jantung, \textit{Cardiothracic} dan \textit{cardiovascular}, serta ahli bedah yang dapat melakukan bedah jantung menggunakan sternotomi. Sternotomi adalah prosedur bedah yang penting untuk memberikan akses ke organ-organ dalam dada, terutama dalam operasi jantung terbuka\cite{townsend2021sabiston}. Apabila dibandingkan dengan kardiolog, ahli bedah jantung dapat melakukan operasi dengan cara membuka rongga dada kemudian melaksanakan bedah jantun, sedangkan kardiolog tidak melakukan operasi bedah, namun melakukan tes dan prosedur lain seperti angioplasti. Dokter spesialis (kardiolog) bertugas menangani berbagai gangguan yang terkait jantung dan sistem pembuluh darah.Jantung memiliki beberapa bagian anatomi (atrium,venrikel, katup) dan beberapa fitur fisiologis (sistol,suara) yang mana telah didokumentasikan selama ratusan tahun lalu. Gangguan pada jantung dapat juga berarti mengalami sakit jantung dan sakit kardiovaskular. Penyakit jantung dan pembuluh darah merupakan salah satu penyebab kematian yang cukup signifikan. penyakit kardiovaskular menyumbang sekitar 30\% kematian dari total kasus penyakit. Angka ini cukup tinggu dikarenakan jantug berperan penting dalam tubuh manusia, yaitu memompa darah ke seluruh organ manusia. Kondisi jantung sangat memengaruhi kesehatan tubuh secara keseluruhan. Apabila jantung memiliki masalah atau gangguan,
+maka tubuh juga akan terpengaruh.\cite{Airlangga2013}
+
+Ilmu kardiolgi telah berkembang sejak ratusan tahun lalu. Adapula beberapa catatan kuno yang telah menjelaskan sedikit mengenai jantung. Pada tahun 1241, Ilmuan Ibnu Sina dikomentari oleh Ibn al-Naiis dimana ia menyebutkan tentang sirkulasi darah saat berkomentar. Kemudian pada Tahun 1628, seorang dokter dari Inggris bernama William Harvey menggambarkan secara tepat bagaimana sistem sirkulasi dan kandungan darah yang dipompa ke seluruh tubuh oleh organ jantung. Selanjutnya, pada tahun 1706, seorang profesor anatomi Prancis bernama Raymond de Vieussens dapat menggambarkan struktur ruang serta pembuluh darah pada jantung. Beliau juga merupakan dokte rpertama yang dapat memvisualisasikan bilik kiri pada jantung secara tepat. pada tahun 1733, seorang biarawan bernama Stephen Hales berhasil mengukur tekanan darah untuk pertama kali. Kemudian pada tahun 1816, seorang dokter prancis bernama Ren´e-Tn´eophile-Hyacinthe Laennec merupakan penemu alat stetoskop untuk melakukan diagnosis sejumlah infeksi pada rongga dada. Pada awal abad 19, dokter Willem Einthoven dari Belanda pada 1903 mengembangkan sistem elektrokardiograf (ECG atau EKG) yang sering digunakan pada masa sekarang. Beliau memenangkan penghargaan Nobel Kedokteran pada 1924. Dokter Amerika bernama James Bryan Herrick, pada tahun 1912, beliau merupakan salah satu orang yang dapat menggambarkan gejala penyakit pada jantung \cite{Airlangga2013}.
+
+\section{ECG atau EKG}
+Elektrokardiogram atau biasa disingkat EKG merupakan sebuah prosedur tes untuk mengukur dan merekam aktivitas listrik jantung dengan menggunakan mesin pendeteksi impuls listrik (elektrokardiograf). Alat ini menerjemahkan impuls listrik pada jantung menjadi grafik yang ditampilkan pada layar pemantau. Metode elektrokardiogram merupakan metode yang aman karena dilakukan tanpa memberik arus listrik secara langsung dan dilakukan secara noninvasif.\cite{halodoc2021ekg}
+Proses metode ini dilakukan dengan cara meletakkan ECG langsung di kulit manusia pada titik tertentu dengan menggunakan elektroda. Elektroda ini dapat mendeteksi perubahan sinyal listrik pada depolarisasi dan repolarisasi selama siklus kardio atau detak jantung \cite{heart2015ecg}. Berikut merupakan contoh dari sinyal ECG:\\
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.6]{gambar/contoh sinyal ECG.jpg}
+  % Keterangan gambar yang diinputkan
+  \caption{ Contoh Sinyal ECG\\
+  sumber: https://www.mdpi.com/2073-431X/13/2/55}
+  % Label referensi dari gambar yang diinputkan
+\end{figure}
+
+\vspace{5ex}
+
+\section{Jenis ECG}
+Terdapat 2 jenis ECG yang umum atau sering digunakan, yaitu resting ECG dan Holter ECG. Resting ECG merupakan jenis perangkat yang dapat melakukan perekaman data gelombang jantung dalam kondisi beristirahat atau tidak dalam melakukan aktivitas. Holter ECG merupakan jenis perangkat yang dapat mengukur impuls listrik dari jantung pengguna hingga beberapa hari untuk membantu melakukan deteksi adanya tekanan darah tinggi, abnormalitas ritme jantung, serta anomali pada jantung lainnya \cite{halodoc2021ekg}.
+
+\section{Gelombang ECG}
+gelombang ECg adalah gelombang yang terbentuk dari aktivitas kelistrikan pada jantung, biasanya diukur dalam satuan milivolt (mV). Gelombang  ECG memiliki tiga elemen dasar yaitu sebuah gelombang P, Kompleks QRS, dan sebuah gelombang T. Ketiga elemen tersebut dihubungkan dengan 5 elemen diagnostik lainnya, yaitu interval PR, gelombang U, segmen ST, titik J dan interval QT. berikut adalah contoh gambar gelombang ECG.\cite{heart2015ecg}
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.45]{gambar/gelombang ECG.png}
+  % Keterangan gambar yang diinputkan
+  \caption{ Contoh Gelombang ECG\\
+  sumber: https://heartology.id}
+  % Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Bentuk kompleks QRS terdiri dari gelombang Q yang defleksi negatif pertama, gelombang R merupakan defleksi positif pertama dan gelombang S merupakan defleksi negatif yang mengikuti gelombang R. Segment ST merepresentasikan waktu yang diperlukan untuk melakukan depolarisasi vetrikular.
+Titik J berfungsi sebagai penghubung antara kompleks QRS dan segmen ST. Area ini sangat penting untuk menilai apakah terjadi elevasi atau depresi pada segmen ST. Elevasi segmen ST bisa menjadi tanda adanya cedera miokard akut, yang sering dikenal sebagai serangan jantung, sementara depresi segmen ST menunjukkan kemungkinan terjadinya iskemia miokard.
+Gelombang T merefleksikan proses repolarisasi ventrikel dan biasanya mengikuti arah kompleks QRS, baik positif maupun negatif, pada sebagian besar lead. Amplitudo gelombang T yang tinggi bisa muncul dalam kondisi seperti hiperkalemia atau pada tahap awal cedera miokard. Jika gelombang T terlihat terbalik, terutama jika perubahan tersebut simetris, ini dapat menandakan terjadinya non-ST elevation myocardial infarction (NSTEMI).
+Sementara itu, interval QT diukur dari awal kompleks QRS sampai akhir gelombang T. Interval ini berkaitan erat dengan frekuensi denyut jantung dan dipengaruhi oleh faktor-faktor seperti usia dan jenis kelamin pasien.\cite{heart2015ecg}
+
+
+\section{Pengembangan Aplikasi Mobile}
+Pengembangan aplikasi mobile merupakan proses pengembangan sebuah perangkat lunak yang dirancang untuk berjalan pada perangkat mobile seperti \textit{smartphone}, tablet, atau perangkat mobile lainnya.
+Sejarah pengembangan aplikasi mobile dimulai sejak era \textit{smartphone} pertama kali diperkenalkan ke masyarakat, mulai dari aplikasi sederhana hingga berkembag menjadi aplikasi yang lebih kompleks dan multi fungsi.
+Ada tiga jenis utama aplikasi mobile, diantaranya, aplikasi native, aplikasi web, dan aplikasi hybrid.
+aplikasi Naative dibuat khusus untuk platform tertentu dengan menggunakan bahssa pemrograman yang didukung untuk perangkat mobile itu sendiri seperti, Swift untuk sistem operasi iOS dan Kotlin untuk sistem operasi android.
+Pada aplikasi web, aplikasi diakses melalui laman browser web pada perangkat mobile, dan pada aplikasi hybrid elemen-elemen pada aplikasi native dan web dapat digabungkan dan biasanya menggunakan framework seperti React Native dan Flutter \cite{IBM2023MobileDev}.\\
+
+ \begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.24]{gambar/react.png}
+  % Keterangan gambar yang diinputkan
+  \caption{Logo React Native\\
+  sumber: https://react.dev/}
+  % Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Pada masa ini pengembang sering menggunakan framework seperti React Native atau pun FLutter untuk mengembangkan aplikasi mobile. React Native memungkinkan pengembangan aplikasi mobile menggunakan JavaScript dan React, sedangkan Flutter adalah framework dari Google yang menggunakan bahasa pemrograman Dart untuk membuat aplikasi mobile yang dapat berjalan di berbagai platform \cite{IBM2023MobileDev}.
+
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.25]{gambar/logo flutter.png}
+  % Keterangan gambar yang diinputkan
+  \caption{Logo Flutter\\
+  sumber: https://flutter.dev/}
+  % Label referensi dari gambar yang diinputkan
+\end{figure}
+
+\section{Algoritma Pan-Tompkins}
+Algoritma Pan-Tompkins adalah salah satu algoritma yang sering digunakan dalam dunia medis dimana algortima ini berfungsi untuk mendeteksi puncak-puncak pada gelombang sinyal denyut jantung berbasis elektrokardiogram (EKG) secara \emph{real-time}. Algoritma ini dikembangkan oleh pan dan Tompkins pada tahun 1985 dan selanjutnya juga dijelaskan oleh Hamilton dan Tompkins.\cite{AlgoritmaPan-Tompkins}
+Pada algortima ini, sinyal jantung berbasis elektrokardiogram (EKG) diproses dengan beberapa filter \emph{bandpass filter} yang terdiri dari \emph{low pass filter} dan \emph{highpass filter}. Selanjutnya adalah mencari nilai turunan dari sinyal, \emph{squaring operation, moving window integration} dan \emph{adjusting the threshold}.\cite{AlgoritmaPan-Tompkins}
+
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=1]{gambar/diagram pan-tompkins.jpg}
+	% Keterangan gambar yang diinputkan
+	\captionsetup{justification=centering}
+	\caption{Diagram Algoritma Pan-Tompkins\\
+	sumber: https://www.mdpi.com/1648-9144/60/4/558}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Bandpass filter pada algoritma Pan-tompkins dibagi menjadi dua bagian yaitu, \emph{lowpass filter} dan \emph{highpass filter} yang berfungsi mengurangi pengaruh dari noise gerak otot, interferensi 60 HZ, \emph{basline wander} dan interferensi gelombang \emph{T-wave}.Passband yang diinginkan untuk memaksimalkan energi QRS pada jangka frekuensi 5-15 Hz.\cite{Pan-Tompkins}\\
+Fungsi transfer pada \emph{second-order lowpass filter} dalam 
+algoritma Pan-Tompkins ditunjukkan pada Persamaan sebagai 
+berikut:\\
+
+\begin{equation}
+\scalebox{2}{$H(z) = \frac{(1 - z^{-6})^2}{(1 - z^{-1})^2}$}
+\end{equation}
+
+
+Pada lowpass filter tersebut, untuk menentukan respons amplitudo gelombang sinyal denyut jantung berbasis elektrokardiogram, dimana T merupakan periode sinyal. sinyal ECG sering memiliki gangguan seperti suara otot atau alat elektronik di sekitar. Low-pass filter digunakan untuk menghilangkan gangguan frekuensi tinggi ini, sehingga hanya sinyal detak jantung yang penting yang tersisa. Tujuannya adalah membersihkan sinyal dari "suara ribut" yang tidak dibutuhkan. digunakan Persamaan sebagai berikut:\\
+
+\begin{equation}
+\scalebox{2}{$\left| H(wT) \right| = \frac{\sin^2(3\omega T)}{\sin^2\left( \frac{\omega T}{2} \right)}$}
+\end{equation}
+
+
+
+Persamaan difference pada filter ini memiliki frekuensi cut-off sekitar 11 Hz, gain sebesar 36, dan delay sebanyak 6 sampel. Persamaan tersebut ditunjukkan pada Persamaan sebagai berikut:\\
+
+\begin{equation}
+	\scalebox{1.3}{$y(nT) = 2y(nT - T) - y(nT - 2T) + x(nT) - 2x(nT - 6T) + x(nT - 12T)$}
+\end{equation}
+
+
+Kemudian highpass filter dalam algoritma Pan-Tompkins memiliki fungsi transfer dalam Persamaan 2.5 sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.5}{$H(z) = \frac{-1 + 32z^{-16} + 2z^{-32}}{1 + z^{-1}}$}
+\end{equation}
+
+
+Pada highpass filter tersebut, untuk menentukan respons amplitudo gelombang sinyal denyut jantung berbasis elektrokardiogram, dimana T merupakan periode sinyal, Setelah dibersihkan dari noise, sinyal masih bisa memiliki gangguan berupa pergeseran garis dasar (baseline wander) yang bisa membuat sinyal tampak tidak stabil. High-pass filter digunakan untuk menghilangkan pergeseran ini, sehingga sinyal menjadi lebih rata dan mudah dianalisis. digunakan Persamaan sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.5}{$\left| H(wT) \right| = \frac{[256 + \sin^2(16\omega T)]^{1/2}}{\cos\left( \frac{\omega T}{2} \right)}$}
+\end{equation}
+
+
+Persamaan differencial pada highpass filter memiliki frekuensi cut-off sekitar 5 Hz, gain sebesar 32, dan delay sebanyak 16 sampel. Persamaan berikut ditunjukkan pada Persamaan sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.5}{$y(nT) = 32x(nT - 16T) - \left[ y(nT - T) + x(nT) - x(nT - 32T) \right]$}
+\end{equation}
+
+
+Setelah melalui proses filtering, sinyal diturunkan untuk 
+memberikan informasi slope QRS complex. Di sini, sinyal dianalisis untuk mendeteksi seberapa cepat sinyal berubah. Karena bagian QRS memiliki perubahan yang sangat cepat, proses ini membantu menyoroti bagian-bagian sinyal yang naik atau turun secara tajam—biasanya itu adalah tanda adanya detak jantung. .Fungsi transfer 
+turunan yang digunakan adalah Persamaan sebagai berikut: 
+\begin{equation}
+	\scalebox{1.5}{$H(z) = \left( \frac{1}{8T} \right) \left( -z^{-2} - 2z^{-1} + 2z + z^2 \right)$}
+\end{equation}
+
+Dalam menentukan respons amplitudo sinyal ketika diturunkan, dengan \emph{T} sebagai periode sinyal. digunakan persamaan sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.5}{$\left| H(wT) \right| = \left( \frac{1}{4T} \right) \left[ \sin(2\omega T) + 2\sin(\omega T) \right]$}
+\end{equation}
+
+
+Kemudian persamaan differencial pada tahap ini ditunjukkan sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.2}{$y(nT) = \left( \frac{1}{8T} \right) - \left[ x(nT - 2T) - 2x(nT) - x(nT - T) + 2x(nT + T) + x(nT + 2T) \right]$}
+\end{equation}
+
+
+Setelah diturunkan , sinyal tersebut akan dipangkatkan untuk setiap poinnya. Setelah perubahan tajam ditemukan, semua nilai sinyal dikuadratkan. Tujuannya adalah menghilangkan nilai negatif (karena kuadrat dari angka negatif menjadi positif) dan membuat puncak detak jantung terlihat lebih menonjol.
+ .Persamaan dalam operasi ini ditunjukkan sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.5}{$y(nT) = \left[ x(nT) \right]^2$}
+\end{equation}\\
+
+
+Hal ini akan membuat seluruh \emph{datapoints} bernilai positif dan melakukan amplifikasi nonlinier dari output turunan yang menekankan frekuensi tinggi.\\
+Tujuan dari window moving integration adalah untuk memperoleh informasi fitur dari bentuk gelombang (waveform), yang akan digunakan sebagai tambahan dari kemiringan (slope) gelombang R. Di sini, N adalah jumlah sampel yang dihitung berdasarkan persamaan yang ditunjukkan pada Persamaan sebagai berikut:\\
+\begin{equation}
+	\scalebox{1.5}{$y(nT) = \frac{1}{N} \left[ x(nT - (N-1)T) + x(nT - (N-2)T) + \cdots + x(nT) \right]$}
+\end{equation}
+
+Jika ukuran window terlalu lebar, maka integrasi 
+waveform akan menggabungkan QRS dan T complex. Jika terlalu 
+sempit, beberapa QRS complex akan memunculkan beberapa 
+puncak gelombang dalam integrasi waveform. Hal tersebut akan 
+memunculkan kesulitan dalam proses deteksi puncak QRS 
+selanjutnya.\cite{Pan-Tompkins}\\
+
+QRS complex berhubungan dengan rising edge dari 
+integrasi waveform. Durasi dari rising edge setara dengan lebar 
+QRS complex. Fiducial marks untuk lokasi temporal QRS 
+complex dapat ditentukan dari rising edge yang mengacu pada 
+fitur waveform yang diinginkan untuk deteksi puncak R.\cite{Pan-Tompkins}\\
+
+Threshold dalam algoritma Pan-Tompkins secara 
+otomatis disesuaikan berada di atas noise. Threshold yang rendah 
+dapat terjadi karena adanya penyesuaian pada rasio sinyal-noise pada bandpass filter.\cite{Pan-Tompkins}
+
+\section{Algoritma Dekomposisi Mode Empiris (EMD)}
+
+EMD atau dekomposisi mode empiris adalah sebuah metode untuk menganalisi sinyal ECG yang kompleks menjadi beberapa lapisan sinyal yang sederhana yang disebut \emph{intrinsic mode functions (IMF)}. Proses ini bekerja dengan cara mengurutkan lapisan - lapisan tersebut dari yang memiliki frekuensi paling tinggi ke frekuensi paling rendah \cite{EMD}.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.5]{gambar/algoritma_EMD.png}
+	% Keterangan gambar yang diinputkan
+	\captionsetup{justification=centering}
+	\caption{Cara Kerja EMD\\ sumber:hhttps://www.researchgate.net/figure/ECG-signal-decomposition-using-EMD-EEMD-and-CEEMDAN-algorithms-and-their-corresponding\_fig5\_325566116}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+EMD Bekerja melalui beberapa proses dengan mengandalkan iterasi yang berulang. Iterasi ini disebut \emph{sifting}. Proses ini dimulai dari beberapa tahap, diantaranya:
+\begin{enumerate}
+	\item Ekstraksi Lapisan Tercepat (IMF1)\\EMD memulai dengan mencari dan menyaring komponen sinyal dengan getaran tercepat (biasanya noise) melalui beberapa tahap sebagai berikut:
+	\begin{enumerate}
+		\item Algoritma menandai semua titik tertinggi (puncak) dan terendah (lembah) pada sinyal.
+		\item Garis imajiner dibuat untuk menghubungkan semua puncak (amplop atas) dan semua lembah (amplop bawah).
+		\item Sebuah garis tren dihitung tepat di tengah-tengah antara amplop atas dan bawah.
+		\item  Garis tren ini dikurangkan dari sinyal asli. Hasilnya, yang merupakan getaran murni tercepat, menjadi IMF pertama (IMF1).
+	\end{enumerate}
+	\item Proses Iteratif\\Setelah lapisan pertama (IMF1) berhasil diekstrak dan dipisahkan, keseluruhan proses "sifting" diulangi lagi pada sinyal yang tersisa. Proses ini terus berlanjut untuk mendapatkan IMF2, IMF3, dan seterusnya, di mana setiap IMF yang baru akan memiliki frekuensi yang lebih rendah (lebih lambat) dari sebelumnya\cite{EMD}. Isi dari iterasi tersebut memiliki beberapa tingkatan yang berbeda, yaitu: 
+	\begin{enumerate}
+		\item \textbf{IMF Frekuensi Tinggi (Lapisan Awal)}\\Komponen seperti IMF1 hingga IMF3 biasanya merepresentasikan noise atau gangguan.
+		\item \textbf{IMF Frekuensi Menengah (Lapisan Tengah)}\\Komponen seperti IMF4 hingga IMF7 adalah inti dari sinyal detak jantung. Lapisan ini mengandung informasi diagnostik paling penting, seperti bentuk gelombang P, QRS, dan T.
+		\item \textbf{IMF Frekuensi Rendah (Lapisan Akhir)}\\Komponen seperti IMF8 hingga IMF11 menunjukkan pergeseran garis dasar (baseline wander) yang lambat.
+		\item \textbf{Residu (r(t))}\\Ini adalah komponen terakhir yang tersisa setelah semua getaran dihilangkan, yang menunjukkan tren datar atau sangat lambat dari keseluruhan sinyal.
+	\end{enumerate}
+	Dalam menentukan r-peak pada data ECG biasanya iterasi dilakukan hanya hingga IMF2 atau IMF3, karena lapisan ini sudah cukup untuk menangkap informasi penting dari sinyal detak jantung. Lapisan-lapisan ini akan memberikan gambaran yang jelas tentang ritme jantung \cite{EMD}.
+\end{enumerate}
+
+\section{Algoritma Hilbert Envelope}
+Transformasi Hilbert dijelaskan bukan dari sisi matematisnya, melainkan sebagai sebuah langkah komputasi praktis dalam alur kerja deteksi R-peak. Dalam konteks ini, transformasi tersebut diterapkan pada sinyal EKG setelah melalui tahap filtering awal untuk menekan gelombang P dan T. Tujuannya adalah untuk menghitung Hilbert envelope, yang secara efektif mengubah setiap kompleks QRS yang tajam dan berosilasi menjadi sebuah "gundukan" atau "hump" positif yang lebih halus. 
+
+Transformasi ini sangat penting karena menyederhanakan sinyal secara drastis, sehingga puncak-R yang tadinya bisa bervariasi dalam bentuk dan amplitudo kini dapat dengan mudah dan andal dideteksi sebagai titik maksimum lokal pada envelope yang dihasilkan \cite{hilbert_envelope}. Adapula cara kerja dari algoritma Hilbert Envelope sebagai berikut:
+\begin{enumerate}
+	\item \textbf{Penggeseran Fase Sinyal}\\Inti dari Transformasi Hilbert adalah sebuah operasi matematika yang mengambil sinyal masukan (EKG yang sudah difilter) dan menghasilkan sinyal baru di mana setiap komponen frekuensinya telah digeser fasenya sebesar 90 derajat. Sinyal baru ini memiliki amplitudo dan bentuk yang mirip, tetapi puncaknya tidak lagi sejajar dengan sinyal asli.
+	\item \textbf{Pembentukan Sinyal Analitik}\\Sinyal asli dan sinyal hasil geseran fase tadi kemudian digabungkan menjadi sebuah sinyal analitik yang bersifat kompleks. Sinyal asli menjadi bagian real, dan sinyal yang fasenya digeser menjadi bagian imajiner. Representasi ini mengubah sinyal dari garis satu dimensi menjadi sebuah jejak dalam bidang dua dimensi.
+	\item \textbf{Kalkulasi Amplitudo Sesaat (Envelope)}\\Dari sinyal analitik ini, amplitudo sesaat atau magnitude-nya dihitung pada setiap titik waktu. Nilai magnitude inilah yang membentuk Hilbert envelope. Proses ini secara efektif mengukur "energi" atau "kekuatan" total dari sinyal pada setiap momen, mengubah osilasi naik-turun menjadi sebuah kurva tunggal yang positif dan halus, atau "gundukan" seperti yang dideskripsikan dalam jurnal. Inilah sebabnya mengapa R-peak yang tajam dapat diubah menjadi bukit yang lebih mudah dideteksi.
+\end{enumerate} 
+
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=1.4]{gambar/hilbert_envelope.png}
+	% Keterangan gambar yang diinputkan
+	\captionsetup{justification=centering}
+	\caption{Cara Kerja Algoritma Hilbert Envelope\\ sumber: https://www.researchgate.net/figure/Signal-transformation-leading-to-detection-of-R-peaks-a-Original-blue-and-DC-bias\_fig2\_267444445}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Proses untuk menghasilkan \textbf{Hilbert envelope} adalah sebuah transformasi sinyal yang mengubah fungsi satu dimensi (1D) yang berosilasi menjadi kurva amplitudo (envelope) 1D yang halus\cite{hilbert_envelope}. Proses ini dapat dipahami melalui tiga langkah komputasi utama yang melibatkan representasi sinyal dalam ruang dua dimensi (2D) secara sementara. Proses ini dapat dipahami melalui tiga langkah komputasi utama berikut:
+
+\begin{enumerate}
+    \item \textbf{Menciptakan Dimensi Kedua dengan Transformasi Hilbert} \\
+    Langkah awal dimulai dengan sinyal masukan $x(t)$, yang merupakan fungsi 1D terhadap waktu. Untuk menganalisis amplitudonya, kita perlu menciptakan dimensi kedua. Di sinilah \textbf{Transformasi Hilbert} berperan.
+    
+    Transformasi Hilbert adalah sebuah operator linear yang diterapkan pada $x(t)$ untuk menghasilkan sinyal baru, $y(t)$. Sinyal $y(t)$ ini merupakan \textit{konjugat ortogonal} dari sinyal asli. Secara praktis, ini berarti setiap komponen frekuensi dalam sinyal asli telah digeser fasenya sebesar 90 derajat ($ \pi/2 $ radian) untuk menghasilkan $y(t)$ \cite{hilbert_envelope}.
+    
+    Dengan demikian, pada akhir langkah ini, kita memiliki dua sinyal: $x(t)$ (sinyal asli) dan $y(t)$ (versi yang fasenya telah digeser 90 derajat).
+
+    \item \textbf{Membentuk Vektor 2D dengan Sinyal Analitik} \\
+    Kedua sinyal 1D tersebut kemudian digabungkan untuk membentuk sebuah \textbf{sinyal analitik}, $z(t)$, yang merupakan representasi sinyal dalam bidang kompleks (2D). Untuk setiap titik waktu $t$, nilai dari sinyal asli $x(t)$ dijadikan sebagai komponen real, dan nilai dari sinyal hasil transformasi $y(t)$ dijadikan sebagai komponen imajiner.
+    
+    Representasi matematis dari sinyal analitik adalah sebagai berikut:
+    \begin{equation}
+        z(t) = x(t) + i \cdot y(t)
+    \end{equation}
+    di mana $i$ adalah unit imajiner ($i = \sqrt{-1}$). Pada representasi ini, $z(t)$ dapat dipandang sebagai sebuah vektor pada bidang kompleks yang pangkalnya berada di titik (0,0) dan ujungnya berada di koordinat $(x(t), y(t))$.
+
+    \item \textbf{Menghitung Panjang Vektor untuk Mendapatkan Envelope} \\
+    \textbf{Hilbert envelope} didefinisikan sebagai magnitudo atau panjang dari vektor sinyal analitik $z(t)$ pada setiap titik waktu. Panjang vektor ini dihitung menggunakan Teorema Pythagoras pada komponen real dan imajinernya.
+    
+    Rumus untuk menghitung envelope, $E(t)$, adalah:
+    \begin{equation}
+        E(t) = |z(t)| = \sqrt{[x(t)]^2 + [y(t)]^2}
+    \end{equation}
+    Hasil dari perhitungan ini, $E(t)$, adalah sebuah fungsi real bernilai positif yang merepresentasikan amplitudo sesaat dari sinyal asli. Kurva $E(t)$ inilah yang disebut sebagai Hilbert envelope.
+\end{enumerate}
+
+\section{Postgresql}
+PostgreSQL telah menjadi salah satu sistem manajemen basis data relasional (RDBMS) terkemuka yang berkembang pesat dalam beberapa dekade terakhir. Sistem ini tidak hanya sekadar penyimpan data, tetapi telah menjadi fondasi bagi berbagai aplikasi modern yang membutuhkan keandalan dan performa tinggi dalam mengelola data . Keberadaan PostgreSQL sebagai sistem basis data open-source yang tangguh telah diakui secara luas oleh komunitas pengembang perangkat lunak di seluruh dunia.
+Perjalanan PostgreSQL dimulai pada tahun 1986 sebagai bagian dari proyek POSTGRES di Universitas California, Berkeley, di bawah arahan profesor Michael Stonebraker \cite{Stonebraker1986}. Dalam perkembangannya, sistem ini mengalami transformasi signifikan hingga menjadi PostgreSQL yang kita kenal saat ini. Menurut Obe dan Hsu \cite{Obe2021}, evolusi PostgreSQL tidak hanya ditandai dengan peningkatan fitur teknis, tetapi juga dengan pertumbuhan komunitas pendukung yang luas dan beragam yang secara konsisten berkontribusi pada penyempurnaan sistemnya.\\
+Keunggulan fundamental PostgreSQL terletak pada arsitekturnya yang dirancang untuk menangani beban kerja yang kompleks dan berskala besar. PostgreSQL menawarkan fleksibilitas luar biasa dalam menangani berbagai jenis data, mulai dari struktur data tradisional hingga format geografis dan dokumen semi-terstruktur. Kemampuan ini menjadikan PostgreSQL sebagai pilihan yang serbaguna untuk berbagai kasus penggunaan bisnis maupun ilmiah \cite{PostgreSQL2022}.
+
+Dalam implementasinya, PostgreSQL memiliki kepatuhan yang ketat terhadap standar SQL, memastikan kompatibilitas yang lebih baik dengan sistem lain dan memudahkan migrasi dari platform berbeda \cite{PostgreSQL2022}. Sebuah penelitian yang dilakukan oleh Kumar dkk.Kepatuhan terhadap standar ini telah menjadi faktor penting dalam adopsi PostgreSQL di lingkungan perusahaan dan organisasi yang memerlukan interoperabilitas sistem \cite{PostgreSQL2022}.\\
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.32]{gambar/logo_postgresql.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Logo PostgreSQL\\ sumber:https://www.postgresql.org}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Sisi keamanan PostgreSQL juga patut diperhitungkan sebagai keunggulan signifikan. PostgreSQL menawarkan mekanisme keamanan multi-lapisan yang meliputi autentikasi kuat, enkripsi data, dan kontrol akses berbasis peran. Dibandingkan dengan sistem basis data lainnya, PostgreSQL secara konsisten menunjukkan komitmen untuk mengatasi kerentanan keamanan dengan pembaruan yang tepat waktu dan transparan \cite{PostgreSQL2022}.\\
+Dari segi performa, PostgreSQL telah menunjukkan kemajuan yang signifikan dalam beberapa tahun terakhir. Studi komparatif yang dilakukan menunjukkan bahwa PostgreSQL dapat bersaing secara efektif dengan sistem basis data komersial dalam skenario olah data intensif \cite{Parra2018} . Optimasi query yang canggih dan kemampuan indeksasi yang komprehensif telah menjadi faktor kunci dalam meningkatkan kecepatan pemrosesan data \cite{Wilson2022}.\\
+
+Salah satu aspek yang membedakan PostgreSQL dari sistem basis data lainnya adalah dukungan terhadap tipe data yang diperluas. Kemampuan untuk mendefinisikan tipe data kustom telah membuka berbagai kemungkinan aplikasi dalam bidang seperti analisis geospasial, pemrosesan bahasa natural, dan komputasi ilmiah \cite{PostgreSQLDocsExtend}. Extension seperti PostGIS telah memperluas kemampuan PostgreSQL dalam menangani data spasial dengan sangat efisien \cite{Obe2021}.
+Dalam konteks aplikasi modern, PostgreSQL juga telah beradaptasi untuk mendukung arsitektur microservice dan pengembangan aplikasi berbasis cloud \cite{Richardson2018}. PostgreSQL menawarkan skalabilitas dan ketersediaan tinggi yang diperlukan untuk memenuhi tuntutan aplikasi terdistribusi. Integrasi dengan teknologi kontainerisasi seperti Docker dan Kubernetes telah mempermudah deployment PostgreSQL dalam lingkungan yang dinamis \cite{DockerHubPostgres}.
+
+PostgreSQL memiliki sejumlah keunggulan signifikan yang tidak dimiliki MySQL, menjadikannya pilihan yang lebih unggul untuk pengembangan aplikasi modern. Pertama, PostgreSQL mendukung tipe data array yang memungkinkan penyimpanan data dalam bentuk list langsung dalam satu kolom, seperti daftar hobi atau kategori produk, sementara MySQL tidak memiliki kemampuan ini dan mengharuskan pembuatan tabel terpisah atau penyimpanan sebagai teks biasa yang sulit diproses. Kedua, PostgreSQL memiliki sistem full-text search yang canggih dan terintegrasi secara native, memungkinkan pencarian teks dengan fitur seperti pencarian kata dengan ejaan mirip dan ranking hasil pencarian, berbeda dengan MySQL yang memerlukan plugin tambahan atau software eksternal seperti Elasticsearch untuk fungsi serupa \cite{Salunke2024Benchmark}.
+
+Dalam hal analisis data, PostgreSQL unggul dengan fitur Window Functions yang memungkinkan analisis data kompleks seperti perhitungan ranking otomatis, perbandingan data periode, dan pembuatan laporan running total, fitur yang baru tersedia di MySQL versi 8.0 dan sebelumnya tidak ada sama sekali. PostgreSQL juga mendukung Recursive Common Table Expressions (CTE) yang memungkinkan query kompleks untuk data hierarkis seperti struktur organisasi perusahaan, kategori produk bertingkat, atau thread komentar bersarang, sementara MySQL tidak dapat melakukan hal ini atau sangat sulit diimplementasikan. Keunggulan lain terletak pada kemampuan PostgreSQL untuk membuat tipe data custom sesuai kebutuhan aplikasi, seperti tipe data "alamat" dengan format khusus atau "koordinat" untuk lokasi, yang tidak dapat dilakukan di MySQL \cite{Karwin2010SQLAntipatterns}.
+
+Keunggulan arsitektural utama PostgreSQL terletak pada sistem ekstensinya yang sangat fleksibel, yang memungkinkan pengembang untuk menghindari praktik desain yang kurang efisien atau "antipattern" yang sering ditemukan pada sistem database lain \cite{Karwin2010SQLAntipatterns}. Fleksibilitas ini terwujud dalam berbagai plugin canggih seperti PostGIS untuk aplikasi geospasial \cite{Obe2021}, pgcrypto untuk enkripsi data, dan uuid-ossp untuk generate ID unik, sebuah kapabilitas di mana sistem plugin MySQL jauh lebih terbatas.
+
+Lebih lanjut, PostgreSQL menawarkan dukungan superior untuk tipe data modern dan logika kompleks. Fitur seperti tipe data JSONB yang efisien dan dapat diindeks, serta kemampuan untuk menulis fungsi dalam berbagai bahasa pemrograman (misalnya Python, Perl, dan JavaScript), memberikan keunggulan signifikan dibandingkan MySQL yang lebih terbatas pada SQL standar \cite{PostgreSQL2022}.
+
+Dari sisi performa, arsitektur Multi-Version Concurrency Control (MVCC) yang diimplementasikan oleh PostgreSQL secara fundamental lebih canggih. Sistem ini memungkinkan operasi baca untuk berjalan tanpa memblokir operasi tulis, sehingga secara efektif mengurangi table locking dan menjaga stabilitas pada beban kerja dengan tingkat concurrency tinggi. Keunggulan performa ini telah divalidasi secara empiris melalui studi benchmark yang menunjukkan PostgreSQL secara signifikan lebih cepat dalam menangani operasi baca dan tulis secara bersamaan dibandingkan MySQL \cite{Salunke2024Benchmark}.
+
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.30]{gambar/postgresql_userinterface.png}
+	% Keterangan gambar yang diinputkan
+	\caption{PostgreSQL User Interface}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Tantangan yang dihadapi PostgreSQL juga tidak bisa diabaikan. Kedalaman fitur dan optimasi lanjut yang dimilikinya, meskipun menjadi kekuatan, dapat menghadirkan kurva pembelajaran yang curam bagi adopsi awal \cite{Wilson2022}. Namun, tantangan ini diimbangi oleh dokumentasi yang sangat lengkap dan komunitas yang aktif.
+
+Di tengah kemunculan sistem basis data NoSQL, PostgreSQL tetap mempertahankan relevansinya dengan mengadopsi fitur-fitur fleksibel. Kemampuannya untuk menyimpan, mengindeks, dan melakukan query pada data JSON secara native telah memperluas kasus penggunaannya untuk menangani model data yang lebih dinamis \cite{PostgreSQL2022}.
+
+Melihat ke masa depan, arah pengembangan PostgreSQL tampaknya akan terus fokus pada peningkatan skalabilitas dan performa. Peta jalan pengembangan resmi mengindikasikan komitmen berkelanjutan untuk meningkatkan kemampuan paralelisme dan distribusi data untuk mendukung beban kerja yang semakin kompleks dan beragam \cite{PGDG2024}.
+
+\section{Bahasa Pemrograman Python}
+\subsection{Sejarah dan Karakteristik Python}
+Python adalah bahasa pemrograman tingkat tinggi yang dikembangkan oleh Guido van Rossum pada tahun 1991. Menurut \cite{lutz2019}, Python dirancang dengan filosofi "readability counts" yang menekankan pada keterbacaan kode dan sintaks yang sederhana. Python merupakan bahasa pemrograman interpretatif, berorientasi objek, dan mendukung multiple paradigm programming termasuk procedural, object-oriented, dan functional programming. Karakteristik ini membuat Python menjadi bahasa yang sangat fleksibel dan dapat digunakan untuk berbagai macam aplikasi mulai dari web development, data science, artificial intelligence, hingga automation scripting.
+
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.46]{gambar/logo_python.png}
+  % Keterangan gambar yang diinputkan
+  \caption{Logo Bahasa Pemrograman python \\ sumber: https://www.python.org}
+  % Label referensi dari gambar yang diinputkan
+\end{figure}
+
+\cite{ramalho2015} dalam bukunya menjelaskan bahwa Python memiliki karakteristik unik sebagai bahasa yang "batteries included", artinya Python menyediakan standard library yang sangat lengkap untuk berbagai keperluan pengembangan aplikasi. Hal ini membuat Python menjadi pilihan yang efisien untuk rapid prototyping dan development. Standard library Python mencakup modul-modul untuk file I/O, networking, database connectivity, GUI development, dan masih banyak lagi, sehingga developer tidak perlu mencari third-party library untuk fungsionalitas dasar.
+
+\subsection{Keunggulan Python dalam Web Development}
+Menurut penelitian yang dilakukan oleh \cite{grinberg2018}, Python memiliki beberapa keunggulan dalam pengembangan web. Pertama, sintaks yang sederhana dimana Python menggunakan indentasi untuk menentukan blok kode, yang membuat kode lebih readable dan maintainable. Kedua, ecosystem yang kaya dimana Python memiliki package manager (pip) dengan jutaan package yang dapat digunakan untuk berbagai keperluan. Ketiga, cross-platform compatibility dimana Python dapat berjalan di berbagai sistem operasi. Keempat, community support yang kuat dimana Python memiliki komunitas yang besar dan aktif yang selalu siap membantu dalam problem solving dan pengembangan library baru.
+Python juga mendukung paradigma pemrograman yang beragam, memungkinkan developer untuk memilih approach yang paling sesuai dengan kebutuhan project mereka. Dynamic typing system yang dimiliki Python juga memungkinkan rapid prototyping, meskipun dengan trade-off pada type safety yang harus dikelola dengan careful coding practices dan comprehensive testing.
+
+\subsection{Python dalam Konteks Web Framework}
+\cite{forcier2008} menjelaskan bahwa Python menyediakan berbagai web framework dengan karakteristik yang berbeda-beda. Framework-framework tersebut dapat dikategorikan menjadi full-stack frameworks seperti Django dan Pyramid yang menyediakan complete solution untuk web development, microframeworks seperti Flask, Bottle, dan FastAPI yang memberikan core functionality dengan fleksibilitas tinggi, serta asynchronous frameworks seperti Tornado dan Sanic yang dioptimalkan untuk high-concurrency applications.
+Setiap kategori framework memiliki use case yang berbeda-beda. Full-stack frameworks cocok untuk rapid development of complex applications dengan banyak built-in features, microframeworks ideal untuk applications yang membutuhkan customization tinggi atau untuk building APIs, sedangkan asynchronous frameworks optimal untuk applications dengan high I/O operations atau real-time features.\\\\
+
+\section{Framework Flask}
+
+\subsection{Pengenalan Flask}
+Flask adalah microframework untuk Python yang dikembangkan oleh Armin Ronacher pada tahun 2010. Menurut \cite{grinberg2018}, Flask didesain sebagai framework yang minimalis namun powerful, memberikan developer kebebasan untuk memilih komponen-komponen yang dibutuhkan dalam aplikasi mereka. Filosofi desain Flask adalah memberikan core functionality yang solid sambil mempertahankan simplicity dan extensibility, sehingga developer dapat membangun aplikasi sesuai dengan kebutuhan spesifik mereka tanpa dibatasi oleh convention yang terlalu rigid.
+
+Istilah 'micro-framework' pada Flask seringkali menjadi subjek diskusi. Seperti yang dijelaskan oleh Miguel Grinberg dalam bukunya yang komprehensif \cite{grinberg2018}, sebutan ini bukan merujuk pada keterbatasan fungsionalitas. Sebaliknya, istilah 'micro' menekankan bahwa inti Flask sengaja dibuat kecil, sederhana, dan tidak memiliki dependensi yang kuat terhadap komponen eksternal. Filosofi ini memberikan fleksibilitas maksimal kepada pengembang untuk memilih dan mengintegrasikan tools dan library sesuai kebutuhan spesifik proyek, sambil tetap menyediakan kemampuan untuk diperluas (extensible) melalui sistem ekstensi yang matang. Hal ini memungkinkan Flask untuk digunakan dalam berbagai macam proyek, mulai dari API sederhana hingga aplikasi web yang kompleks.
+
+\subsection{Arsitektur Flask}
+Arsitektur Flask secara fundamental dirancang sebagai sebuah framework WSGI (Web Server Gateway Interface), yang menjadikannya kompatibel dengan berbagai web server standar industri. Menurut dokumentasi resminya, inti dari Flask tidak dibangun dari nol, melainkan bersandar pada fondasi kokoh dari dua library utama: Werkzeug, yang menangani lapisan WSGI, interaksi request/response, dan berbagai utilitas web; serta Jinja2, yang berfungsi sebagai template engine untuk me-render HTML secara aman dan efisien.
+
+Ekosistem Flask juga didukung oleh komponen-komponen penting lainnya, seperti Click untuk pembuatan command-line interface (CLI) dan ItsDangerous untuk menandatangani data secara kriptografis guna mengamankan sesi dan token. Lebih lanjut, untuk mengelola sumber daya dan memastikan operasi yang aman dalam lingkungan multi-threaded, Flask mengimplementasikan konsep application context dan request context yang canggih \cite{FlaskDocumentation2025}.
+
+\subsection{Pola Desain dalam Flask}
+Meskipun Flask tidak secara kaku memaksakan pola desain arsitektur seperti Model-View-Controller (MVC), komunitasnya telah mengadopsi pola-pola yang efektif untuk mencapai separation of concerns (pemisahan tugas) dan membangun aplikasi yang terstruktur dengan baik. Sebagaimana dijelaskan secara mendalam oleh Miguel Grinberg \cite{grinberg2018}, pendekatan yang umum digunakan melibatkan pembagian aplikasi menjadi tiga komponen utama:
+
+\begin{itemize}
+	\item \textbf{Model:} Lapisan yang bertanggung jawab atas data dan logika bisnis aplikasi, sering kali diimplementasikan menggunakan library seperti SQLAlchemy.
+	\item \textbf{View Function:} Fungsi-fungsi Python yang menerima permintaan HTTP dan mengembalikan respons. Ini adalah inti dari logika penanganan request.
+	\item \textbf{Template:} Lapisan presentasi yang dibuat menggunakan template engine Jinja2 untuk menghasilkan HTML yang akan ditampilkan kepada pengguna.
+\end{itemize}
+
+Untuk mengelola aplikasi yang lebih besar, Grinberg juga mempopulerkan penggunaan pola Application Factory dan Blueprints. Blueprints memungkinkan pengorganisasian view function dan komponen terkait ke dalam modul-modul yang dapat digunakan kembali, sehingga menjaga kode tetap bersih dan mudah dipelihara seiring dengan pertumbuhan aplikasi.
+Blueprint Pattern merupakan another important design pattern dalam Flask yang memungkinkan developer untuk mengorganisir aplikasi menjadi modul-modul yang dapat digunakan kembali. Menurut \cite{grinberg2018}, Blueprint memungkinkan developer untuk memisahkan aplikasi menjadi komponen-komponen logis, mendukung modular application design, dan memfasilitasi code reusability. Blueprint sangat useful untuk large applications dimana organization dan modularity menjadi critical factors untuk maintainability.
+
+\subsection{Keunggulan Flask}
+Flask memiliki sejumlah keunggulan fundamental yang menjadikannya pilihan populer untuk pengembangan aplikasi web dengan Python. Sebagaimana dijabarkan dalam panduan praktis oleh Copperwaite \cite{Copperwaite2015LearningFlask}, framework ini dirancang dengan filosofi "micro" yang membuatnya sangat ringan (lightweight) dan cepat. Prinsip ini juga memberikan fleksibilitas maksimal, di mana pengembang bebas memilih komponen dan library sesuai kebutuhan spesifik proyek tanpa terbebani oleh fitur bawaan yang tidak diperlukan.
+
+Selain arsitekturnya yang fleksibel, Flask dikenal karena kurva pembelajarannya yang landai berkat sintaks yang sederhana dan intuitif. Meskipun intinya kecil, Flask sangat bisa diperluas (extensible) melalui sistem ekstensi yang matang, memungkinkan integrasi yang mudah dengan berbagai tools pihak ketiga. Pengalaman pengembangan juga dipermudah dengan adanya dukungan bawaan untuk unit testing dan debugger interaktif yang sangat membantu dalam proses identifikasi dan perbaikan masalah \cite{Copperwaite2015LearningFlask}.
+
+\subsection{Flask Extensions}
+Kekuatan utama Flask dalam pembangunan layanan web modern terletak pada ekosistem ekstensinya yang matang, yang memungkinkan pengembang untuk menambahkan fungsionalitas secara modular dan efisien. Sebagaimana dijelaskan oleh Dwyer \cite{Dwyer2018FlaskWebServices}, pendekatan ini membuat inti aplikasi tetap sederhana, sementara fitur-fitur kompleks ditangani oleh komponen-komponen spesialis.
+
+Untuk membangun sebuah layanan web yang utuh, pengembang dapat mengintegrasikan berbagai ekstensi kunci. Misalnya, Flask-SQLAlchemy menyediakan lapisan abstraksi untuk interaksi database, Flask-Login mengelola autentikasi pengguna untuk mengamankan endpoint, dan Flask-RESTful secara signifikan mempercepat pengembangan REST API yang terstruktur. Ekstensi penting lainnya seperti Flask-WTF untuk validasi data dan Flask-Migrate untuk manajemen skema database melengkapi ekosistem ini. Sistem ini menegaskan filosofi Flask yang mengedepankan fleksibilitas, di mana pengembang hanya perlu mengadopsi fungsionalitas yang mereka butuhkan untuk proyek mereka \cite{Dwyer2018FlaskWebServices}
+
+\section{Perbandingan Flask dengan Framework Lain}
+\subsection{Flask vs Django}
+Studi komparatif yang dilakukan oleh \cite{jadhav2019} menunjukkan perbedaan fundamental antara Flask dan Django dalam approach terhadap web development. Django mengadopsi filosofi "batteries included" sebagai full-stack framework yang menyediakan complete solution untuk web development, termasuk ORM, admin interface, authentication system, dan berbagai built-in features lainnya. Sebaliknya, Flask mengadopsi pendekatan minimalis sebagai microframework yang memberikan core functionality dengan fleksibilitas tinggi untuk customization.
+Perbedaan dalam learning curve juga signifikan dimana Flask lebih mudah dipelajari untuk pemula karena concepts yang simple dan straightforward, sedangkan Django memiliki learning curve yang lebih steep karena banyaknya built-in features dan conventions yang harus dipahami. Dari segi fleksibilitas, Flask memberikan freedom yang lebih besar dalam architectural decisions, sementara Django lebih opinionated dengan conventions yang established. Untuk ukuran aplikasi, Flask lebih cocok untuk small to medium applications atau microservices, sedangkan Django lebih optimal untuk large-scale applications dengan complex requirements.
+
+\subsection{Performance Comparison}
+Penelitian benchmark yang dilakukan oleh \cite{techempower2020} menunjukkan bahwa Flask memiliki performance yang kompetitif dengan framework lain dalam kategori microframework. Meskipun Flask tidak secepat framework asynchronous seperti FastAPI atau Sanic dalam handling concurrent requests, Flask tetap memberikan performance yang adequate untuk mayoritas use cases. Performance Flask dapat dioptimalkan lebih lanjut melalui proper caching strategies, database optimization, dan deployment configurations yang tepat.
+Faktor-faktor yang mempengaruhi performance Flask antara lain adalah choice of WSGI server, database optimization, caching implementation, dan static file handling. Dengan proper optimization, Flask applications dapat mencapai performance levels yang sangat competitive untuk production environments.
+
+\section{Implementasi dan Best Practices}
+
+\subsection{Struktur Aplikasi Flask}
+\cite{grinberg2018} merekomendasikan struktur aplikasi Flask yang scalable dan maintainable. Struktur yang direkomendasikan memisahkan different concerns ke dalam modules yang berbeda, dengan app package yang berisi core application logic, migrations folder untuk database schema changes, tests folder untuk unit dan integration tests, requirements.txt untuk dependency management, dan config.py untuk application configurations. Struktur ini memungkinkan clear separation of concerns dan memudahkan team collaboration dalam development process.
+Organization yang baik juga mencakup proper naming conventions, consistent code formatting, dan comprehensive documentation. Flask applications juga benefits dari implementation of logging strategies yang proper untuk monitoring dan debugging purposes. Configuration management yang baik juga essential untuk managing different environments seperti development, testing, dan production.
+ 
+\subsection{Security Best Practices}
+Menurut \cite{owasp2019}, security merupakan aspek critical dalam web development yang harus diperhatikan sejak awal development process. Beberapa security best practices dalam Flask development meliputi input validation menggunakan Flask-WTF untuk form validation dan sanitization, proper authentication dan authorization implementation untuk protecting sensitive resources, CSRF protection menggunakan CSRF tokens untuk preventing cross-site request forgery attacks, SQL injection prevention melalui penggunaan ORM atau parameterized queries, dan session security dengan proper session configuration dan secure cookie settings.
+Security considerations lainnya termasuk implementation of HTTPS, proper error handling yang tidak expose sensitive information, rate limiting untuk preventing abuse, dan regular security audits untuk identifying potential vulnerabilities. Flask provides various tools dan extensions yang memudahkan implementation of security best practices ini.
+
+\section{Library Locust Pada Bahasa Pemrogrman Python}
+Locust adalah framework load testing open-source yang dikembangkan khusus untuk melakukan performance testing pada aplikasi web dan sistem berbasis HTTP \cite{locust2024github}. Framework ini memungkinkan penulisan skrip load test yang scalable menggunakan bahasa Python murni, dengan dukungan event-based architecture menggunakan gevent yang memungkinkan satu proses untuk menangani ribuan concurrent users. Berbeda dengan tools load testing konvensional yang menggunakan format konfigurasi atau GUI kompleks, Locust menyediakan pendekatan yang lebih intuitif dan developer-friendly \cite{betterstack2024locust}.
+
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.48]{gambar/logo_locust.jpg}
+  % Keterangan gambar yang diinputkan
+  \caption{Logo Library Locust \\ sumber: https://locust.io}
+  % Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Keunggulan utama Locust terletak pada arsitektur event-based yang memanfaatkan gevent, memberikan efisiensi dalam resource utilization dibandingkan dengan tools load testing konvensional \cite{blazemeter2024locust}. Pendekatan ini memungkinkan Locust untuk mensimulasikan jutaan pengguna secara bersamaan dengan konsumsi memori dan CPU yang lebih optimal. Arsitektur ini menggunakan cooperative multitasking yang memungkinkan switching antar tasks tanpa overhead yang signifikan seperti pada thread-based systems.
+
+Locust mengimplementasikan arsitektur master-slave untuk distributed testing, di mana satu master node mengkoordinasikan multiple slave nodes untuk mensimulasikan load yang lebih besar \cite{pflb2022locust}. Arsitektur ini memungkinkan horizontal scaling dengan menambahkan lebih banyak worker nodes sesuai kebutuhan testing. Komunikasi antar nodes menggunakan protokol yang lightweight untuk meminimalkan overhead network.
+
+Locust mengimplementasikan konsep TaskSets untuk modeling perilaku pengguna yang realistis. TaskSets memungkinkan simulasi perilaku pengguna yang kompleks dengan berbagai skenario interaksi, di mana setiap Locust dalam swarm memiliki satu atau lebih behaviors yang terpasang padanya \cite{betterstack2024locust}. Sistem ini memberikan fleksibilitas dalam mendefinisikan user journey yang mencerminkan pola penggunaan aplikasi di dunia nyata, termasuk think time, wait time, dan probabilitas eksekusi task tertentu.
+
+Locust menyediakan web-based interface yang memungkinkan monitoring real-time terhadap performance metrics \cite{pflb2022locust}. Interface web ini memberikan visualisasi throughput, response times, dan errors selama testing berlangsung, dengan kemampuan untuk start, stop, dan modify test parameters secara dinamis. Dashboard mencakup grafik real-time untuk requests per second, response time distribution, dan failure rate analysis.
+
+Framework Locust dirancang dengan prinsip extensibility, memungkinkan developer untuk membuat custom clients, custom statistics, dan custom web UI extensions \cite{blazemeter2024locust}. Hal ini memungkinkan adaptation untuk berbagai protokol selain HTTP, seperti WebSocket, gRPC, atau custom TCP protocols. Python-based nature dari Locust memungkinkan integrasi dengan berbagai library Python untuk data processing, reporting, dan analysis.
+
+Kemampuan distributed testing menjadi salah satu fitur unggulan Locust dalam konteks modern cloud computing. Framework ini memudahkan pelaksanaan load test yang terdistribusi di multiple machines, memberikan fleksibilitas untuk melakukan testing skala besar dengan memanfaatkan multiple server atau instance cloud \cite{microsoft2024azure}. Integrasi dengan cloud services seperti Azure Load Testing memperluas kemampuan testing ke skala enterprise dengan hosted load generators dan detailed reporting.
+
+Meskipun memiliki banyak keunggulan, Locust memiliki beberapa limitasi yang perlu dipertimbangkan. Dependency pada Python GIL (Global Interpreter Lock) dapat menjadi bottleneck dalam certain CPU-intensive scenarios, meskipun event-based architecture mitigates sebagian besar issues ini \cite{betterstack2024locust}. Untuk protokol selain HTTP, diperlukan additional development untuk custom clients.Adoption Locust memerlukan familiarity dengan Python programming, yang dapat menjadi barrier untuk teams yang tidak memiliki Python expertise. Namun, hal ini juga menjadi keunggulan untuk development teams yang sudah menggunakan Python dalam application development \cite{blazemeter2024locust}.
+
+Perkembangan Locust terus berlanjut dengan fokus pada improved scalability, better cloud integration, dan enhanced reporting capabilities. Community-driven development memastikan framework ini terus evolve sesuai dengan kebutuhan modern performance testing \cite{locust2024github}. Integration dengan modern observability tools dan support untuk emerging protocols menjadi area development yang aktif.
+
+\begin{comment}
+%-------------------------------------------------------------------------------%
+\section*{ }
+Demi mendukung tutorial ini, dibutuhkan beberapa teori penunjang sebagai bahan acuan dan referensi. Dengan demikian tutorial ini menjadi lebih terarah. 
+\vspace{1ex}
+
+\section{Cara Menulis Daftar}
+\underline{Menulis Dartar Item}
+\begin{itemize}
+	\item Ini Urutan Pertama. Ini Urutan Pertama. Ini Urutan Pertama. Ini Urutan Pertama. Ini Urutan Pertama. Ini Urutan Pertama. Ini Urutan Pertama. 
+	\item Menulis Item kedua.Menulis Item kedua.Menulis Item kedua.Menulis Item kedua.Menulis Item kedua.Menulis Item kedua.Menulis Item kedua.
+	\item Ini Urutan Ketiga
+\end{itemize}
+
+\underline{Menulis daftar urutan}
+\begin{enumerate}
+	\item Ini Urutan Pertama
+	\item Ini Urutan kedua
+	\begin{enumerate}
+		\item Sub Urutan Pertama
+		\item Sub Urutan Kedua
+	\end{enumerate} 
+	\item Ini Urutan Ketiga
+\end{enumerate}
+
+
+\section{Cara Penulisan Persamaan}
+Cara menulis persamaan  inline pada text $\sum_{i=1}^{N} x_iy_i$
+
+
+Contoh Integral
+\begin{equation}\label{eq:persamaan1}
+y=\int_{0}^{2\pi} cos(x) dx
+\end{equation}
+Persamaan \ref{eq:persamaan1} adalah contoh menulis fungsi $cos(\alpha x)$ dari $0\le x\le 2\pi$.\\
+Menjajarkan persamaan
+\begin{align}
+y&=\int_{0}^{2\pi}cos(x)dx\\
+&=sin(x)|_0^{2\pi}\\
+&=sin(2\pi)-sin(0)\\
+&=0
+\end{align}
+Persamaan \ref{eq:matrix} adalah matrix.
+\begin{equation}\label{eq:matrix}
+\textbf{X}=\begin{bmatrix}
+x_{11}&x_{12}&\cdots&x_{1m}\\
+x_{21}&x_{22}&\cdots&x_{2m}\\
+\vdots&\vdots&\ddots&\vdots\\
+x_{n1}&x_{n2}&\cdots&x_{nm}
+\end{bmatrix}
+\end{equation}
+\vspace{1ex}
+\section{Cara Penulisan Tabel}
+\begin{table}[H]
+	\caption{Tabel Contoh}
+	\begin{tabular}{|l|l|l|l|}
+		\hline
+		No & X & Y & C \\ \hline
+		1 & 0 & 0 & 1 \\ \hline
+		2 & 0 & 1 & 0 \\ \hline
+		3 & 1 & 0 & 0 \\ \hline
+		4 & 1 & 1 & 0 \\ \hline
+	\end{tabular}
+\end{table}
+
+
+\begin{table}[H]
+	\label{tab:tabelcontoh2}
+	\caption{Tabel ini contoh 2}
+	\begin{tabular}{|l|l|l|l|}
+		\hline
+		\multirow{2}{*}{\textbf{No}} & \multicolumn{3}{l|}{\textbf{Data}} \\ \cline{2-4} 
+		& \textbf{x} & \textbf{y} & \textbf{z} \\ \hline
+		\textbf{1} & \textbf{0.1} & \textbf{0.2} & \textbf{0.3} \\ \hline
+		\textbf{2} & \textbf{0.4} & \textbf{0.5} & \textbf{0.6} \\ \hline
+	\end{tabular}
+\end{table}
+Pada Tabel \ref{tab:tabelcontoh2} di tunjukan cara membuat tabel.
+
+
+\begin{sidewaystable}
+	\centering
+	\caption{Tabel ke samping}
+	\begin{tabular}{|l|l|l|l|}
+		\hline
+		\multirow{2}{*}{\textbf{No}} & \multicolumn{3}{l|}{\textbf{Data}} \\ \cline{2-4} 
+		& \textbf{x} & \textbf{y} & \textbf{z} \\ \hline
+		\textbf{1} & \textbf{0.1} & \textbf{0.2} & \textbf{0.3} \\ \hline
+		\textbf{2} & \textbf{0.4} & \textbf{0.5} & \textbf{0.6} \\ \hline
+	\end{tabular}
+	
+\end{sidewaystable}
+\newpage
+\section{Cara Meletakan Gambar}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{bab2/LambangTeknikKOmputer}
+	\caption{Lambang Teknik Komputer  }
+	\label{fig:lambangteknikkomputer}
+\end{figure}
+\section{Cara Membuat  sitasi}
+
+Ini adalah cara  sitasi ke buku menggunakan cite\{Refferensi\}\\
+
+Contoh : sitasi ke 1
+ \cite{Brathwaite2009}.\\
+Daftar referensi terletak pada file 
+\textit{lainnya/pustaka.bib}\\
+
+contoh  sitasi ke 2
+\cite{Friedman1997}
+\newline
+\section{Algoritma}
+Contoh Algoritma
+
+\begin{algorithm}[H]
+	\SetKwInOut{Input}{Input}
+	\SetKwInOut{Output}{Output}
+	
+	\underline{function Euclid} $(a,b)$\;
+	\Input{Two nonnegative integers $a$ and $b$}
+	\Output{$\gcd(a,b)$}
+	\eIf{$b=0$}
+	{
+		return $a$\;
+	}
+	{
+		return Euclid$(b,a\mod b)$\;
+	}
+	\caption{Euclid's algorithm for finding the greatest common divisor of two nonnegative integers}
+\end{algorithm}
+\newpage
+\section{Tools Online Yang Cukup Membantu}
+Beberapa tools yang dapat digunakan untuk menulis tesis dengan latex.
+\subsection{Online equation editor: HostMath }
+\begin{center}
+	\includegraphics[width=1\linewidth]{bab2/Hosmath}
+	\captionof{figure}{http://hostmath.com/}
+	\label{fig:hosmath}
+\end{center}
+
+
+
+
+\newpage
+\subsection{Detexify LaTeX handwritten symbol recognition}
+\begin{center}
+	\includegraphics[width=\linewidth]{bab2/Detexify}
+	\captionof{figure}{http://detexify.kirelabs.org/classify.html}
+	\label{fig:detexify}
+\end{center}
+\newpage
+\subsection{Tables Generator }
+\begin{center}
+	
+	\includegraphics[width=0.7\linewidth]{bab2/TabelGenerator}
+	\captionof{figure}{https://www.tablesgenerator.com/}
+	\label{fig:tabelgenerator}
+\end{center}
+
+%\begin{landscape}
+
+
+	\begin{landscape}
+		
+		\subsection{Long Table}
+		\begin{spacing}{1}	
+			\begin{longtable}{|p{3cm}| p{7cm} | p{7cm} | p{7cm}|}
+				\caption{Posisi dan kontribusi penelitian}\label{table:Posisidankontribusipenelitian} \\ \hline
+				\nohyphens{\textbf{Topik riset Tentang Registrasi}} & 
+				Metode & 
+				Kontribusi Peneliti Lain &
+				Kontribusi Peneliti \\ \hline
+				\endfirsthead
+				\caption[]{Posisi dan kontribusi penelitian \textit{(Lanjutan..)}}\\ \hline
+				Topik riset Registrasi & 
+				Metode & 
+				Kontribusi Peneliti Lain &
+				Kontribusi Peneliti \\ \hline
+				\endhead
+				\multicolumn{4}{r}{{\textit{Tabel bersambung..}}} \\ 
+				\endfoot
+				\endlastfoot 
+				Ekstraksi feature & Kurvature pada suatu titik dihitung pada beberapa skala dengan fitting permukaan ke titik lokal pada berbagai macam ukuran. (Ho dan Gibbins, 2009) & Multi-scale Feature Extraction from 3D Meshes and Unstructured Point Cloud & \\ \hline 
+				Estimasi vektor normal & Fitting tangen vektor pada data titik untuk menentukan vektor normal berbasis local voronoy mesh. (OuYang dan Feng, 2005) & Metoda baru untuk estimasi vektor normal. & \\ \hline 
+				Estimasi principal direction & The Adjacent-Normal Cubic Approximation (Goldfeather dan Interrante, 2004) & Estimasi principal direction dan vektor normal pada permukaan dengan noise yang tinggi. &\\ \hline 
+				Registrasi berbasis fitur permukaan. & Normal distribution transform. (Pathak, Birk, Vaskevicius, dan Poppinga, 2010) & Online registrasi pose untuk menentukan posisi robot. & \\ \hline 
+				Registrasi 3D berbasis warna. & Warna RGB (Johnson dan Kang, 1997). (Douadi dkk., 2006) & Menggantikan fitur geometri ketika informasi geometri permukaan tidak mencukupi. & \\ \hline 
+				& Registrasi berbasis warna HSV. (Druon, Aldon, dan Crosinier, 2006) & Registrasi tidak dipengaruhi oleh intensitas warna. & \\ \hline 
+				& Registrasi dengan Modified color ICP kombinasi antara warna RGB dengan jarak ecludiean. (Joun, Ang, Kang, Chung, dan Yu, 2009) & Registrasi untuk lingkungan 3D. & \\ \hline 
+				Registrasi Berbasis geometri permukaan. & Registrasi dengan angular invariant feature. (Jiang dkk., 2009) & \textit{Angular invariant feature} invariant terhadap rotasi dan skala. & \\ \hline 
+				& Point Feature Histograms (PFH) robust multi-dimensional features. (Rusu, Blodow, Marton, Soos, dan Beetz, 2007) & Kombinasi curvature, vektor normal, dan vektor principal direction. & \\ \hline 
+				& Fitting quadratic surface (Chen dan Bhanu, 2007) & Permukaan lokal sebagai deskriptor untuk kombinasi curvature, vektor normal, dan vektor principal direction. & \\ \hline 
+				& & & Registrasi Citra 2D multiview untuk penangkap gerak manusia Semina Sesindo 2010 (Yuniarno, Mardi, Sumpeno, dan Hariadi, 2010) \\ \hline 
+				& & & Registrasi permukaan berbasis surface curvature feature. Jurnal Jatit (Yuniarno, Hariadi, dan Purnomo, 2013a) \\ \hline 
+				Outlier Removal & Tiga konstrain untuk memperoleh korspondensi akurat. (Liu, 2008) & Korespondensi yang akurat & \\ \hline 
+				& Dua konstrain untuk memperoleh korspondensi akurat. (Xin dan Pu, 2010) & Perbaikan tiga konstrain yang diusulkan oleh Liu dengan meletakan origin ke titik berat permukaan. & \\ \hline 
+				& & & Perbaikan korespondensi dengan rigid constraint berbasis dua titik referensi dan surface curvature feature Jurnal Kursor (Yuniarno, Hariadi, dan Purnomo, 2013b) \cite{Brathwaite2009} \\ \hline 
+			\end{longtable}
+		\end{spacing}
+	\end{landscape}
+
+
+%\end{landscape}
+\section{Tabel Rencana Penelitian }
+
+
+\begin{table}[h!]
+	
+	\caption{Rencana Penelitian}
+	\begin{tabular}{|l|l|l|l|l|l|l|l|l|l|}
+		\hline
+		& \multicolumn{9}{c|}{\textbf{Semester Ke}} \\ \cline{2-10} 
+		\multirow{-2}{*}{} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\ \hline
+		Rencana 1 & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} &  &  &  &  \\ \hline
+		Rencana 2 &  &  & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} &  &  \\ \hline
+		Rencana 3 &  &  &  &  &  & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000} \\ \hline
+		Rencana 4 &  & \cellcolor[HTML]{000000} & \cellcolor[HTML]{000000}{\color[HTML]{000000} } & \cellcolor[HTML]{000000}{\color[HTML]{000000} } & \cellcolor[HTML]{000000}{\color[HTML]{000000} } & \cellcolor[HTML]{000000}{\color[HTML]{000000} } & \cellcolor[HTML]{000000}{\color[HTML]{000000} } & \cellcolor[HTML]{000000}{\color[HTML]{000000} } & \cellcolor[HTML]{000000}{\color[HTML]{000000} } \\ \hline
+	\end{tabular}
+\end{table}
+\end{comment}
+
+

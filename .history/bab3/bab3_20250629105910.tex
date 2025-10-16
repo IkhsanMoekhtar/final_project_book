@@ -1,0 +1,258 @@
+\chapter{METODOLOGI}
+\label{sec:chap3_metodologi}
+
+\section{Diagram Blok}
+
+Dalam perancangan aplikasi diperlukan adanya diagram blok untuk mengatur bagaiamana aplikasi dan hal-hal lainnya akan berjalan secara umum. Berikut adalah diagram blok untuk Pembuatan Aplikasi Mobile Untuk paramedis Berbasis Data Rekam Medis ECG Pasien.
+
+% Contoh input gambar dengan format *.jpg
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.65]{gambar/diagram_blok.png}
+  % Keterangan gambar yang diinputkan
+  \caption{Diagram Blok}
+  % Label referensi dari gambar yang diinputkan
+  
+\end{figure}
+
+Diagram blok yang digunakan menunjukkan alur pengerjaan pada aplikasi yang terdiri dari desain dan perencanaan mengenai aplikasi mobile yang nantinya akan digunakan oleh paramedis. Desain dan perencanaan tersebut meliputi, desain front-end aplikasi mobile, desain website, desain backend dan desain database. pengumpulan data yang diambil menggunakan alat ECG Monitor dengan nama produk yaitu HealForce. Selanjutnya data \emph{ECG} akan diekstraksi untuk diproses menggunakan program yang sudah dibuat menggunakan bahasa pemrograman \emph{python}. selanjutnya data yang sudah diekstraksi akan diproses agar dapat dioperasikan pada aplikasi mobile. Proses tersebut mencakup preproccessing dan postprocessing. Preprocessing dilakukan agar program aplikasi mobile dapat membaca data ECG dengan baik dan postprocessing dilakukan agar visualisasi data terlihat menarik dan mudah diolah oleh paramedis. Selanjutnya akan dilakukan uji coba \emph{input} data ECG kedalam database yang sudah dibuat, uji coba tersebut dilakukan seperti operasi CRUD (\emph{Create, Read, Update,} dan \emph{Delete}) serta melakukan uji coba database dengan mengandalkan API menggunakan Node JS. dan yang terkhir melakukan maintenance terkait pengembangan aplikasi mobile agar lebih optimal dan efisien.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.15]{gambar/ERD.png}
+	% Keterangan gambar yang diinputkan
+	\caption{ERD Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{fig:erd-aplikasi}
+\end{figure}
+
+Pada Gambar~\ref{fig:erd-aplikasi} ditampilkan Entity Relationship Diagram (ERD) yang mencakup beberapa tabel data dari aplikasi mobile yang akan dikembangkan. Tabel-tabel tersebut antara lain terdiri dari tabel `pasien` yang berisi data-data seperti nama, nomor rekam medis, golongan darah, dan kolom-kolom data lainnya. 
+
+Pada tabel `pasien`, atribut `nomor rekam medis` berfungsi sebagai \emph{Unique Key}, `id\_pasien` sebagai \emph{Primary Key}, dan `id\_paramedis\_utama` sebagai \emph{Foreign Key} yang merujuk ke tabel `paramedis`. Sesuai dengan ERD pada Gambar~\ref{fig:erd-aplikasi}, seorang pasien dapat memiliki banyak \emph{ECG records}, dan banyak paramedis dapat menangani banyak pasien, sehingga hubungan antar entitas bersifat \emph{many-to-many}.\\
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.58]{gambar/activity_diagram.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Activity Diagram Aplikasi}
+	% Label referensi dari gambar yang diinputkan
+	\label{fig:activity-diagram-aplikasi}
+\end{figure}
+
+Selain dari diagram yang sudah dijelaskan sebelumnya, terdapat activity diagram \ref{fig:activity-diagram-aplikasi} yang berisi alur penggunaan aplikasi dan website yang dibuat pada sisi user yaitu paramedis. Alur dimulai dari user mengakses website untuk input data SCP-ECG pasien yang berasal dari alat ECG Monitor, Kemudian website akan mendeteksi apakah file-file tersebut sudah memiliki data identitas atau tidak, jika belum maka website akan membuat table pasien baru pada database dan jika sudah ada identitas terkait pada file maka website akan menambahkan data ECG baru ke table pasien dengan user terkait. Selanjutnya akan beralih pada aplikasi mobile. Pada halaman utama akan menampilkan dashboard berisi nama-nama pasien yang sudah dinput tadi pada website, jika user mengklik pada salah satu nama pasien akan menuju halaman berisi data-data ECG pasien terkait. User dapat melihat visualisasi data ECG pasien pada aplikasi mobile jika user melakukan klik pada salah satu data ECG. user dapat melihat atau mengakses data tersebut untuk menampilkan hasil visualisasi data ECG pasien serta memberikan data-data terkait seperti \emph{Beat per Minute} (BPM), \emph{Heart Rate Variability }(HRV), serta informasi-informasi lainnya.
+
+\section{Desain dan Tampilan}
+
+\subsection{Desain dan Tampilan Pada Website}
+Dikarenakan keterbatasan kemampuan pada alat ECG Monitor maka diperlukan sebuah website untuk \emph{input} data pasien agar dapat diakses melalui aplikasi \emph{mobile} Berikut adalah tampilan dari website menggunakan \emph{framework} flask dengan menggunakan bahasa pemrograman python.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.31]{gambar/UI_website.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Desain Website}
+	% Label referensi dari gambar yang diinputkan
+	\label{fig:ui-website}
+\end{figure}
+
+Berdasarkan gambar \ref{fig:ui-website} UI menampilkan beberapa fitur terkait \emph{Upload File, Recent Upload}, dan Tambah Pasien Baru Cepat. Pada UI \emph{Upload File} menampilkan jenis file apa saja yang bisa diinputkan diantaranya yaitu file .SCP dan file zip dimana file zip juga harus berisi beberapa data .SCP. Selain itu ada juga tampilan dari \emph{Recent Upload} yang berisi \emph{history} data-data yang telah diupload ke dalam database. Pada bagian UI "Tambah Pasien Baru Cepat" berfungsi untuk menambahkan pasien baru dengan hanya memberi nama pada pasien. UI memang terlihat cukup sederhana dikarenakan website hanya digunakan untuk input data .SCP kedalam database yang kemudian akan ditampilkan pada aplikasi mobile.
+
+\subsection{Desain dan Tampilan pada Aplikasi Mobile}
+Dalam menampilakan data yang sudah diterima pada aplikasi mobile diperlukan desain UI dengan tujuan agar pengguna dapat membaca data SCP-ECG dengan baik. Berikut adalah desain dari aplikasi yang sudah dibuat.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.3]{gambar/rancangan_desain_aplikasi.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Desain Dasboard Aplikasi Mobile}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Aplikasi ECG Reader ini menampilkan antarmuka untuk melihat dan menganalisis data jantung. Bagian atas menunjukkan sumber data yang berasal dari server WebSocket dengan informasi jumlah sampel yang diproses. Area tengah menampilkan grafik sinyal ECG dengan pola gelombang jantung berwarna hijau yang memperlihatkan aktivitas kelistrikan jantung. Bagian bawah berisi panel analisis yang menyajikan metrik penting seperti detak jantung (BPM), irama jantung, variabilitas detak jantung (HRV), dan jumlah puncak R yang terdeteksi. Aplikasi juga menampilkan statistik interval RR. Keseluruhan desain antarmuka dibuat sederhana namun informatif, memungkinkan pengguna untuk dengan cepat memahami kondisi jantung berdasarkan data yang ditampilkan. Desain aplikasi diharapkan dapat membantu pengguna dalam menganalisa sinyal jantung dengan cepat dan dapat memeberikan keputusan terhadap pasien dengan waktu yang singkat.\\\\
+
+
+\section{Pengumpulan Data}
+Pengambilan data merupakan proses yang cukup krusial dan merupakan penentu kualitas dari hasil penelitian. dalam subbab ini akan dijelaskan bagaimana proses pengambilan data dan bagaimana data akan diproses.
+
+\subsection{Pengambilan Data Menggunakan alat ECG Monitor}
+Pengambilan data pada subbab ini dilakukan dengan menggunakan alat ECG Monitor dengan input data ECG berasal dari ECG generator yang disambungkan ke alat ECG monitor. Selanjutnya data tersebut dipindahkan menuju aplikasi pembacaan data ECG. Berikut adalah tampilan data ECG yang sudah di proses pada aplikasi:
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.47]{gambar/data_ecg.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Data ECG}
+	% Label referensi dari gambar yang diinputkan
+	
+\end{figure}
+
+\subsection{Input Data Kedalam PostgreSQL}
+Agar data dapat dibaca pada aplikasi mobile diperlukan input data ecg yang sudah dikumpulkan kedalam database postgresql. Input data dilakukan melalui website yang dibuat menggunakan framework flask dan dengan menggunakan bahasa pemrograman python yang dijalankan secara lokal. Berikut adalah tampilan data yang akan masuk kedalam database.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.57]{gambar/tampilan_input_data.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Input Data ECG Pada Website}
+	% Label referensi dari gambar yang diinputkan
+	\label{fig:tampilan-input-data-website}
+\end{figure}
+
+Gambar \ref{fig:tampilan-input-data-website} menampilkan data yang akan masuk kedalam database melalui framework flask. Sebelum masuk kedalam database, website akan melakukan pengelompokkan data ECG berdasarkan identitas yang terdapat pada setiap file .SCP yang dimasukkan pada sesi upload. Setelah melakukan pengelompokkan website akan menyatukan beberapa file dengan identitas yang sama dan tanggal pembuatan yang sama kedalam postgresql dan membuat user baru jika nama user belum ada pada database dan jika nama user sudah ada maka website hanya akan menambahkan rekam ECG baru kedalam user yang sesuai. Untuk algoritma identifikasi pasien akan dijelaskan pada subbab Algoritma Ekstrasi Data.
+
+\section{Algoritma Ekstraksi Data}
+Data tersebut nantinya akan dibaca menggunakan program python yang dibuat agar dapat ditampilkan pada aplikasi mobile. Program python akan memproses data ECG melalui komputer lokal dan selanjutnya akan dikirimkan ke aplikasi mobile melalui websocket. untuk sementara ini komunikasi antara komputer lokal dan aplikasi mobile dilakukan melalui jaringan lokal saja.\\\\
+
+Pengaplikasian algoritma ekstraksi data juga meliputi penggunaan algoritma pan-tompkins dimana algoritma ini bertugas untuk menemukan data rr interval atau data puncak sinyal jantung. Data-data tersebut berfungsi dalam menemukan BPM(beat per minute), HRV(Heart Rate Variable), dan data-data penting lainnya.
+
+Program ini merupakan modul Python untuk mendekode dan menganalisis file SCP-ECG (Standard Communications Protocol for computer-assisted Electrocardiography) yang dihasilkan oleh perangkat medis Healforce dimana perangkat ini adalah alat ECG monitor yang digunakan dalam pengambilan data.
+
+\begin{enumerate}
+    \item Pembacaan Header (Section 0): Ekstraksi informasi tentang offset dan ukuran semua bagian dalam file. Selain itu Section 0 juga berisi data-data dari section lain yang ada pada file .SCP.
+    
+    \item Ekstraksi Data Pasien (Section 1): Akuisisi informasi demografis dan klinis pasien. Informasi tersebut terdiri dari beberapa \emph{Tag} yang disimpan dalam variabel. \emph{Tag} tersebut terdiri dari \emph{Tag2} yang berisi ID pasien, \emph{Tag25} yang berisi tanggal mulai rekaman, \emph{tag26} waktu mulai rekaman dan beberapa \emph{Tag} lainnya.
+    
+
+    \item Definisi Lead ECG (Section 3): Penentuan konfigurasi lead dan parameter terkait.
+   
+
+    \item Pemrosesan Data Ritme (Section 6): Pembacaan data ritme jantung terkompresi. Data pada section ini terdiri dari jumlah lead ECG, nomor sampel awal, dan nomor sampel akhir.
+    
+
+    \item Analisis Metrika Jantung (Section 9): Ekstraksi heart rate dan penanda iregularitas. Section ini terdiri data-data yang lebih detail terkait sinyal jantung seperti, pengali nilai amplitudo, interval waktu sampel dan membaca ukuran data yang sudah dikompresi pada setiap lead dan menyimpan data.
+    
+\end{enumerate}
+
+Algoritma tersebut diaplikasikan pada program python dan menghasilkan data ECG seperti pada gambar.\\
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.47]{gambar/data_ecg_python.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Tampilan Data ECG Pada Program Python}
+	% Label referensi dari gambar yang diinputkan
+	\label{fig:tampilan-data-ecg}
+\end{figure}
+
+File dengan tipe data .SCP hanya mampu menampung data sinyal jantung selama satu menit dalam satu file, maka dari pada itu, dalam membaca seluruh informasi yang terkait dalam file .SCP perlu mengidentifikasi nama pasien atau user yang terdapat pada file .SCP, kemudian menggabungkan beberapa file dengan identitas yang sama serta memisahkan beberapa file dengan waktu pembuatan atau pengambilan sinyal jantung yang berbeda.
+
+\section{\emph{preproccessing} data}
+dalam melakukan \emph{preprocessing} data ecg dilakukan beberapa tahap terkait, dimulai dari pengumpulan data dengan menggunakan beberapa library pada pemrograman python seperti NumPy, Pandas, Matplotlib, dan library khusus ECG seperti biosppy dan pyhrv untuk analisis sinyal jantung.Selain beberapa library tersebut ada juga library buatan yaitu \texttt{healforce\_scp\_ecg} digunakan untuk membaca data dalam format SCP yang merupakan standar untuk data ECG. Berikut adalah diagram alir tahap dari preprocessing data SCP-ECG. Diagram tersebut akan diplikasikan dalam bentuk webpage yang sederhana namun interaktif, untuk desain webpage dapat dilihat pada gambar
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.67]{gambar/diagram_preprocessing.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Diagram Alir Preprocessing Data SCP-ECG}
+	% Label referensi dari gambar yang diinputkan
+	\label{fig:diagram-preproccessing}
+\end{figure}
+
+Diagram \ref{fig:diagram-preproccessing} menunjukkan bagaimana alur persiapan data sebelum diolah dan dikirimkan menunju aplikasi mobile. Terdapat program untuk mengorganisir dan menganalisis data rekaman elektrokardiogram (ECG) dalam format .SCP. Program ini membaca semua file .SCP dari folder input, mengidentifikasi ID pasien dan timestamp rekaman, kemudian menyortir file-file tersebut ke dalam struktur folder berdasarkan ID pasien, tanggal, dan waktu. Ini memudahkan penelusuran data rekaman ECG berdasarkan pasien dan waktu pengambilan data.
+
+Selanjutnya, program ini melakukan analisis data ECG untuk setiap pasien dengan mengekstrak sinyal ECG dan informasi detak jantung. Jika pustaka biosppy tersedia, program akan membuat visualisasi berupa plot ikhtisar detak jantung dan sampel grafik ECG selama 10 detik pertama dari rekaman. Program juga menghitung statistik dasar seperti durasi total rekaman, jumlah detak yang terdeteksi, dan rata-rata detak jantung per menit, yang semuanya disimpan dalam file teks.
+
+Hasil analisis disimpan dalam struktur folder yang terorganisir, di mana setiap pasien memiliki folder terpisah yang berisi subfolder untuk setiap tanggal dan waktu rekaman. Setiap subfolder waktu berisi plot ikhtisar detak jantung, plot sampel ECG, dan file statistik terkait rekaman tersebut. Program juga membuat laporan ringkasan untuk setiap pasien yang mencakup semua tanggal dan waktu rekaman, memberikan gambaran menyeluruh tentang data ECG yang tersedia untuk pasien tersebut.\\
+
+Selanjutnya data yang sudah tersusun akan divisualisasikan untuk menampilkan review isi dari file serta menginisiasi kolom untuk perubahan file dalam bentuk CSV. berikut adalah potongan data yang sudah dikonversi dalam bentuk .CSV.
+
+\begin{table}[H]
+	\centering
+	\caption{Tabel Data ECG}
+	\begin{tabular}{|l|l|}
+		\hline
+		Elapsed Time & ECG I (mV) \\ \hline
+		4:52.313 & 0.100\\ \hline
+		4:52.319 & 0.060\\ \hline
+		4:52.326 & 0.110\\ \hline
+		4:52.333 & 0.220\\ \hline
+		4:52.340 & 0.320\\ \hline
+		4:52.346 & 0.350\\ \hline
+		4:52.353 & 0.320\\ \hline
+		4:52.360 & 0.280\\ \hline
+		4:52.366 & 0.290\\ \hline
+		4:52.373 & 0.360\\ \hline
+		4:52.379 & 0.480\\ \hline
+		4:52.386 & 0.580\\ \hline
+		4:52.393 & 0.600\\ \hline
+		4:52.399 & 0.530\\ \hline
+		4:52.413 & 0.360 \\ \hline
+		4:52.426 & 0.400\\ \hline
+		4:52.433 & 0.410\\ \hline
+		4:52.440 & 0.350\\ \hline
+		4:52.446 & 0.210\\ \hline
+		4:52.453 & 0.040\\ \hline
+		4:52.459 & -0.070\\ \hline
+		4:52.466 & -0.110\\ \hline
+		4:52.473 & -0.070\\ \hline
+		4:52.480 & -0.010\\ \hline
+		4:52.486 & 0.040\\ \hline
+		4:52.493 & 0.050\\ \hline
+		4:52.500 & 0.000\\ \hline
+		4:52.506 & -0.090\\ \hline
+		4:52.513 & -0.160\\ \hline
+		4:52.519 & -0.160\\ \hline
+		4:52.526 & -0.110\\ \hline
+		4:52.533 & -0.020\\ \hline
+		4:52.540 & 0.060\\ \hline
+	\end{tabular}
+\end{table}
+
+Tabel memiliki beberapa informasi  waktu dalam format hh:mm:ss serta interval waktu sekitar 6 sampai 7 milidetik menandakan sampling rate yang digunakan pada sinyal jantung pada file .SCP sebesar 150Hz , dan kolom selanjutnya diisi dengan data sinyal jantung dalam satuan milivolt (mV).
+
+
+\newpage
+
+\section{Visualisasi Data}
+Pada bagian ini data yang sudah di preprocessing akan divisualisasikan menggunakan perangkat mobile seperti smartphone. pada aplikasi smartphone akan dilakukan visualisasi menggunakan bahasa framework flutter. dalam merealisasikan hal tersebut maka akan dibuat diagram alir terkait komunikasi dan visualisasi data antara program dengan perangkat mobile, berikut adalah diagram alirnya.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.68]{gambar/komunikasi_data.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Diagram Alir Visualisasi Data SCP-ECG}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Setelah Komunikasi Data oleh backend berjalan dengan baik, data akan dikirimkan melalui protokol websocket dalam bentuk csv yang kemudian pada aplikasi mobile akan membaca data tersebut berserta informasi lainnya. Berikut adalah tampilan data setelah divisualisasikan.
+
+\begin{figure} [H] \centering
+	% Nama dari file gambar yang diinputkan
+	\includegraphics[scale=0.57]{gambar/UI_aplikasi.png}
+	% Keterangan gambar yang diinputkan
+	\caption{Visualisasi Data Melalui Aplikasi Mobile}
+	% Label referensi dari gambar yang diinputkan
+\end{figure}
+
+Visualisasi data mencakup beberapa informasi umum terkait data sinyal jantung seperti, BPM(\emph{Beat Per Minute}), irama jantung, variasi detak jantung, dan jumlah R-peaks pada sinyal jantung yang ditampilkan. 
+
+\begin{comment}
+\section*{ }
+Pada penelitian ini nantinya akan terdiri dari lima langkah utama yaitu :
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\linewidth]{bab3/BlokDiagram}
+	\caption{Blok Diagram Penelitian}
+	\label{fig:blokdiagram}
+\end{figure}
+
+
+\section{Data}
+Data adalah citra yang diperoleh dari kamera dengan ukuran $300\times 300$ dari beberapa sudut pandang yang berlainan.
+\section{Pemprosesan Mula}
+Citra yang telah diperoleh telah terpapar oleh gaussia noise sehingga perlu diperbaiki.
+\section{Ekstraksi Fitur}
+\lipsum[2]
+\subsection{Fitur Warna}
+\lipsum[1]
+\subsection{Fitur Permukaan}
+\section{Pembelajaran}
+\lipsum[4]
+\section{Deteksi}
+\lipsum[2]
+\end{comment}
+
+
+
+
+

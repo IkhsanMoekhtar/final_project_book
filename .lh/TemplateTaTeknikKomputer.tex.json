@@ -1,0 +1,22 @@
+{
+    "sourceFile": "TemplateTaTeknikKomputer.tex",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1747723605062,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1747723865188,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -40,12 +40,12 @@\n \n %========================================\n % Daftar Penguji\n %========================================\n-\\PengujiSatu{}{} \n-\\PengujiDua{}{} \n+\\PengujiSatu{Dr. Eko Mulyanto Yuniarno,S.T.,M.T.}{19680601199512 1 009} \n+\\PengujiDua{Arta Kusuma Hernanda, S.T., M.T.}{1996202311024} \n %Tambahkan dosen penguji 3\n-\\PengujiTiga{Arta Kusuma Hernanda, S.T., M.T.}{1996202311024} \n+\\PengujiTiga{Yusril Izza, S.T., M.Comp}{1992202511059} \n \n \n %========================================\n %Identitas Departement dan fakultas\n"
+                }
+            ],
+            "date": 1747723605062,
+            "name": "Commit-0",
+            "content": "\\title{Buku Tugas Akhir ITS}\n\\author{Ikhsan Moekhtar}\n% Pengaturan ukuran teks dan bentuk halaman dua sisi\n\\documentclass[12pt,twoside]{report}\n\\input{Init/Init.tex}\n%========================================\n%Template ini di modifikasi oleh departement Teknik Komputer ITS\n%dari template yang telah dibuat Musk, Elon Reeve\n%=======================================\n\n%=======================================\n%Direktori Penting \n%1. Init : Berisi File penting terkait dengan konfigurasi .\n%            Isi dari direktori ini jangan diubah\n%2.KataPengantar \n%3. Abstrak : berisi abstrak untuk bahasa indonesia dan bahasa inggris \n%4. Bab1-Bab5 : Isi tiap-tiap bab\n%5. Pustaka : Berisi daftar pustaka \n%6. Biografi penulis \n%=======================================\n\n%========================================\n% Identutas Mahasiswa} \n%========================================\n\\NamaMahasiswa{Ikhsan Moekhtar}{5024 21 1046}\n\n%========================================\n%Identitas Tugas Akhir\n%========================================\n\\KodeMataKuliah{EC234801}\n\\JudulTAInd{PEMBUATAN APLIKASI MOBILE UNTUK PARAMEDIS\nBERBASIS DATA REKAM MEDIS ECG PASIEN}\n\\Tempat{Surabaya}\n\n%========================================\n% Daftar Pembimbing \n%========================================\n\\PembimbingSatu{Dr. Diah Puspito Wulandari, S.T., M.Sc.}{19801219200501 2 001} \n\\PembimbingDua{Dr. Arief Kurniawan, S.T., M.T.}{19740907 200212 1 001} \n\n%========================================\n% Daftar Penguji\n%========================================\n\\PengujiSatu{}{} \n\\PengujiDua{}{} \n%Tambahkan dosen penguji 3\n\\PengujiTiga{Arta Kusuma Hernanda, S.T., M.T.}{1996202311024} \n\n\n%========================================\n%Identitas Departement dan fakultas\n%========================================\n\\KepalaDepartemen{Dr. Arief Kurniawan, S.T., M.T.}{19740907 200212 1 001} \n\\Departemen{Teknik Komputer}{Computer Engineering}\n\\Fakultas{Teknologi Elektro dan Informatika Cerdas}{Intelligent Electrical And Informatics Technology}\n\\SingkatanFakultas{FTEIC}{FIEI}\n\n\n% Isi keseluruhan dokumen\n\\begin{document}\n\\input{Init/TataLetak.tex} \n\n% Bab 1 pendahuluan\n\\input{bab1/bab1.tex}\n\\cleardoublepage\n\\input{bab2/bab2.tex}\n\\cleardoublepage\n\\input{bab3/bab3.tex}\n\\cleardoublepage\n\\input{bab4/bab4.tex}\n\\cleardoublepage\n\\input{bab5/bab5.tex}\n\\cleardoublepage\n\\input{Init/DaftarPustaka.tex}\n\\cleardoublepage\n\\input{BiografiPenulis/biografi-penulis.tex}\n\\cleardoublepage\n\\end{document}\n"
+        }
+    ]
+}

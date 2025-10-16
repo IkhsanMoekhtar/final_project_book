@@ -1,0 +1,73 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{ABSTRAK}{i}{Doc-Start}%
+\contentsline {chapter}{ABSTRACT}{iii}{Doc-Start}%
+\contentsline {chapter}{KATA PENGANTAR}{v}{Doc-Start}%
+\contentsline {chapter}{DAFTAR ISI}{vii}{Item.6}%
+\contentsline {chapter}{DAFTAR GAMBAR}{xi}{chapter*.1}%
+\contentsline {chapter}{DAFTAR TABEL}{xiii}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}PENDAHULUAN}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Latar Belakang}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Rumusan Masalah}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Tujuan}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Batasan Masalah}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Manfaat}{3}{section.1.5}%
+\contentsline {chapter}{\numberline {2}KAJIAN PUSTAKA}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Hasil penelitian/perancangan terdahulu}{5}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Aplikasi \emph {Telemedicine} Pasien Jantung Yang Dilengkapi Sensor \emph {Wireless ECG} (Meidini Alma Asmaranida)}{5}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Pembuatan Aplikasi Mobile Untuk Telekonsultasi Berbasis Rekaman Suara Auskultasi Jantung Dan Paru-paru (Visco Octavia Asmaradara)}{5}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}\textit {Biomedical Signal Processing: An ECG Application }(Chen Xie)}{5}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Jantung}{6}{section.2.2}%
+\contentsline {section}{\numberline {2.3}kardiologi}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}ECG atau EKG}{7}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Jenis ECG}{8}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Gelombang ECG}{8}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Pengembangan Aplikasi Mobile}{9}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Algoritma Pan-Tompkins}{9}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Algoritma Dekomposisi Mode Empiris (EMD)}{12}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Algoritma Hilbert Envelope}{14}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Postgresql}{16}{section.2.11}%
+\contentsline {section}{\numberline {2.12}Bahasa Pemrograman Python}{18}{section.2.12}%
+\contentsline {subsection}{\numberline {2.12.1}Sejarah dan Karakteristik Python}{18}{subsection.2.12.1}%
+\contentsline {subsection}{\numberline {2.12.2}Keunggulan Python dalam Web Development}{19}{subsection.2.12.2}%
+\contentsline {subsection}{\numberline {2.12.3}Python dalam Konteks Web Framework}{19}{subsection.2.12.3}%
+\contentsline {section}{\numberline {2.13}Framework Flask}{19}{section.2.13}%
+\contentsline {subsection}{\numberline {2.13.1}Pengenalan Flask}{19}{subsection.2.13.1}%
+\contentsline {subsection}{\numberline {2.13.2}Arsitektur Flask}{20}{subsection.2.13.2}%
+\contentsline {subsection}{\numberline {2.13.3}Pola Desain dalam Flask}{20}{subsection.2.13.3}%
+\contentsline {subsection}{\numberline {2.13.4}Keunggulan Flask}{21}{subsection.2.13.4}%
+\contentsline {subsection}{\numberline {2.13.5}Flask Extensions}{21}{subsection.2.13.5}%
+\contentsline {section}{\numberline {2.14}Perbandingan Flask dengan Framework Lain}{21}{section.2.14}%
+\contentsline {subsection}{\numberline {2.14.1}Flask vs Django}{21}{subsection.2.14.1}%
+\contentsline {subsection}{\numberline {2.14.2}Performance Comparison}{22}{subsection.2.14.2}%
+\contentsline {section}{\numberline {2.15}Implementasi dan Best Practices}{22}{section.2.15}%
+\contentsline {subsection}{\numberline {2.15.1}Struktur Aplikasi Flask}{22}{subsection.2.15.1}%
+\contentsline {subsection}{\numberline {2.15.2}Security Best Practices}{22}{subsection.2.15.2}%
+\contentsline {section}{\numberline {2.16}Library Locust Pada Bahasa Pemrogrman Python}{22}{section.2.16}%
+\contentsline {chapter}{\numberline {3}METODOLOGI}{25}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Diagram Blok}{25}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Desain dan Tampilan}{30}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Desain dan Tampilan Pada Website}{30}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Desain dan Tampilan pada Aplikasi Mobile}{31}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Pengumpulan Data}{32}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Pengambilan Data Menggunakan alat ECG Monitor}{32}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Input Data Kedalam PostgreSQL}{33}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Algoritma Ekstraksi Data}{34}{section.3.4}%
+\contentsline {section}{\numberline {3.5}\emph {preproccessing} data}{35}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Visualisasi Data}{37}{section.3.6}%
+\contentsline {chapter}{\numberline {4}PENGUJIAN}{41}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Pengujian Fungsionalitas}{41}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Pengujian Fitur Visualisasi Data}{41}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Pengujian Perbandingan Data Asli Dengan Aplikasi Mobile}{43}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Pengujian Algoritma Kalkulasi Data ECG}{47}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Pengujian Akurasi Terhadap Algoritma Pan Tompkins}{47}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Pengujian Akurasi Terhadap Algoritma Envelope-Based Adaptive Peak Detection}{49}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Pengujian Akurasi Terhadap Algoritma Empirical Mode Decomposition (EMD) dan Hilbert Transform}{50}{subsection.4.2.3}%
+\contentsline {section}{\numberline {4.3}Pengujian Kinerja}{53}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Pengujian Aplikasi Dalam Penanganan Data Yang Banyak}{53}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Pengujian kinerja Aplikasi Mobile}{54}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Pengujian Kinerja Website}{59}{subsection.4.3.3}%
+\contentsline {chapter}{\numberline {5}PENUTUP}{63}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Kesimpulan}{63}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Saran}{63}{section.5.2}%
+\contentsline {chapter}{DAFTAR PUSTAKA}{65}{section.5.2}%
+\contentsline {chapter}{BIOGRAFI PENULIS}{69}{chapter*.57}%
